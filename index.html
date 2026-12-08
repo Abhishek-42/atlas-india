@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d2b">
+  <title>India Geo Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="atlas">
+    <header class="masthead">
+      <a class="brand" href="index.html" aria-label="India Geo Atlas home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16"/><circle cx="20" cy="20" r="10"/><path d="M20 0V6M20 34V40M0 20H6M34 20H40"/><path class="brand-india" d="M15 7l3 2 3-1 2 3-2 3 3 3 4 1 3-2 3 1-2 4-3 1-2 3-3-1-3 4-3 7-2-5-3-6-4-4-2-3 4-1 2-3-1-3z"/></svg>
+        <span>India Geo Atlas<span class="brand-sub">GEOGRAPHICAL ATLAS</span></span>
+      </a>
+      <nav class="nav" aria-label="Atlas navigation">
+        <button id="national" class="nav-active" aria-current="page" type="button">India</button>
+        <button id="explore-nav" type="button">Explore</button>
+        <a id="about-nav" href="/about">About us</a>
+      </nav>
+      <div class="search-wrap">
+        <label class="search" for="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Find a region" autocomplete="off" aria-controls="search-panel" aria-expanded="false"><kbd>/</kbd></label>
+        <div id="search-panel" class="search-panel" hidden>
+          <div class="search-filters" role="group" aria-label="Search scope">
+            <button type="button" data-scope="all" aria-pressed="true">All</button>
+            <button type="button" data-scope="state" aria-pressed="false">States</button>
+            <button type="button" data-scope="district" aria-pressed="false">Districts</button>
+            <button type="button" data-scope="place" aria-pressed="false">Cities / towns</button>
+            <button type="button" data-scope="selected" aria-pressed="false">Selected region</button>
+          </div>
+          <div id="results" class="results" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </header>
+    <main class="composition">
+      <section class="intro" aria-labelledby="region-title">
+        <div class="edition"><span class="hairline"></span> ATLAS / 01</div>
+        <button id="browse" class="directory-link" type="button">States &amp; territories <span aria-hidden="true">↗</span></button>
+        <div class="intro-content">
+          <div id="breadcrumb" class="eyebrow">SOUTH ASIA / NATIONAL ATLAS</div>
+          <h1 id="region-title">India<span>.</span></h1>
+          <p id="description">A geographical portrait of a nation. Explore its states, districts and the places that connect them.</p>
+        </div>
+        <div class="statistics" aria-labelledby="stats-title">
+          <div class="eyebrow">IN FOCUS</div>
+          <h2 id="stats-title">The nation in numbers.</h2>
+          <div id="stats" aria-live="polite"></div>
+          <p id="stats-note" class="stats-note">Historical baseline · Census of India, 2011</p>
+        </div>
+        <div class="reference">20° 35′ N &nbsp; 78° 58′ E<br><span>Indian subcontinent</span></div>
+      </section>
+      <div id="sidebar-resizer" class="sidebar-resizer" role="separator" aria-label="Resize information sidebar" aria-orientation="vertical" aria-valuemin="220" aria-valuemax="460" aria-valuenow="310" tabindex="0"></div>
+      <section class="map-stage" aria-label="Interactive administrative map">
+        <canvas class="map-grid" id="map-grid" aria-hidden="true"></canvas>
+        <div id="map"></div>
+        <canvas id="map-roofs" class="map-roofs" aria-hidden="true"></canvas>
+        <div class="map-heading"><span class="status-dot"></span><span id="layer-title">ADMINISTRATIVE GEOGRAPHY</span><small id="map-status" role="status">Loading boundaries…</small></div>
+        <div id="map-error" class="map-error" hidden><h2>Map unavailable</h2><p id="error-message">Check your internet connection and try again.</p><button id="retry" type="button">Reload map</button></div>
+        <div id="map-tooltip" class="map-tooltip" hidden></div>
+        <button id="back" class="map-back" type="button" hidden>← &nbsp; Back to India</button>
+        <div id="place-card" class="place-card" hidden><button id="close-place" type="button" aria-label="Close place details">×</button><div class="eyebrow" id="place-type">CITY</div><h2 id="place-name"></h2><p id="place-coordinates"></p></div>
+        <div class="map-meta">
+        <div class="map-legend"><span class="swatch"></span> <span id="legend-region">Administrative region</span><span class="swatch selected"></span> Selected region <span class="city-key" hidden></span><span class="city-key-text" hidden>City / town</span></div>
+        <details id="map-attribution" class="atlas-attribution">
+          <summary aria-label="Map data credits" title="Map data credits">i</summary>
+          <div id="attribution-text" class="attribution-text">Map data credits</div>
+        </details>
+        </div>
+        <div class="map-tools" aria-label="Map controls">
+          <button id="reset" title="Reset view" aria-label="Reset map" type="button"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 9m0-6v6h6"/></svg></button>
+          <button id="zoom-in" title="Zoom in" aria-label="Zoom in" type="button">+</button>
+          <button id="zoom-out" title="Zoom out" aria-label="Zoom out" type="button">−</button>
+          <button id="dimension" title="Toggle 2D or 3D" aria-label="Toggle 3D map" aria-pressed="false" type="button">2D</button>
+          <button id="fullscreen" title="Fullscreen" aria-label="Toggle fullscreen map" type="button"><svg viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+        </div>
+        <div class="map-caption"><span>01</span> / <span id="level-label">STATE BOUNDARIES</span></div>
+        <div class="map-hint">Drag to explore · Scroll to zoom · Right-drag to rotate</div>
+      </section>
+    </main>
+    <footer class="footer"><span>INDIA / A DIGITAL GEOGRAPHICAL ATLAS</span><div class="footer-links"><button id="sources" type="button">Sources</button><span>EXPLORER <span class="gold">·</span> V1.0</span></div></footer>
+  </div>
+  <dialog id="drawer" class="drawer" aria-labelledby="drawer-title"><div class="drawer-top"><div><div class="eyebrow">THE ATLAS</div><h2 id="drawer-title">Explore regions</h2></div><button id="close" class="close" type="button" aria-label="Close panel">×</button></div><div id="drawer-content"></div></dialog>
+  <noscript>Enable JavaScript to explore the interactive map.</noscript>
+</body>
+</html>

@@ -1,0 +1,68 @@
+# India Geo Atlas — v1.0
+
+The first finalized frontend release of India Geo Atlas, based on the approved V7 design. This is an interactive geographical atlas frontend, not yet the complete national settlement database.
+
+## Getting started
+
+Extract the release archive and open its directory. Run:
+
+```bash
+python -m http.server 8000
+```
+
+Open http://localhost:8000 in a modern WebGL-capable browser. The application is a static multi-page site, served directly from the project root. The About page is provided by `about/index.html`; hosts may serve `/about` directly or redirect it to `/about/`. Python is optional for local preview only; no persistent server process or server-side runtime is required by the application. No npm installation, build step or API key is needed. Internet access is required for the map library, fonts and geographical datasets.
+
+## Project structure
+
+| File | Responsibility |
+| --- | --- |
+| `index.html` | Semantic page layout, navigation, sidebar, map controls and dialogs |
+| `style.css` | Responsive layout, navy/gold and teal themes, sidebar resizing and animations |
+| `script.js` | Data retrieval and caching, map rendering, camera, visibility, selection, search and controls |
+| `tests/test_interactions.py` | Optional offline browser regression suite |
+| `about/index.html` | Independent About page with shared navigation |
+| `CHANGELOG.md` | Release changes |
+
+The application uses plain HTML, CSS and JavaScript with MapLibre GL JS 4.7.1. The custom roof outline projection relies on this pinned MapLibre version; test real rendering before upgrading it.
+
+## Approved behavior
+
+- **India:** navy-and-gold national overview; flat map by default, with a restrained hover highlight. Regional selection retains national context.
+- **Explore:** teal detailed map, also flat by default; state, district and settlement selection isolates the selected geography. Back returns to its parent and Reset restores India. Search and the state directory can change regions.
+- **3D:** stable, opaque, shallow extrusion with thin black roof outlines. A restrained surface-colour highlight indicates hover in both tabs. No hover glow, tooltip, lifting, duplicated polygons or height changes.
+- **2D Explore:** opaque fill emphasis and animated mint boundary glow, without duplicated polygon surfaces.
+- The grid follows the map camera, and the sidebar can be resized with a pointer or keyboard. Resize updates are frame-coalesced, with a synchronous map redraw and a single final zoom-floor recalculation. National pan and zoom limits apply throughout. Scrollbars use a slim, theme-matched gold or teal thumb with native scrolling preserved.
+
+## Navigation and search
+
+- Right-drag rotates at 0.12 degrees per horizontal pixel; vertical right-drag adjusts pitch in 3D at 0.10 degrees per pixel. The selected state or district bounding-box center (or selected settlement coordinate) is the rotation pivot; without selection, rotation uses the viewport center. Native touch gestures and keyboard controls remain available. Map constraints can limit pivot behavior near geographical limits.
+- Selection uses an eased camera transition and retains the state while its district source loads, subject to provider availability.
+- Search scopes are All, States, Districts, Cities / towns and Selected region. Search uses cached normalized names, a 50 ms input debounce, shared in-flight district requests and a 12-result cap. Previously retrieved districts and settlements remain searchable across state changes during the session. A spinner indicates pending data, partial matches appear as soon as available, and provider errors are distinct from no matches in available records. The full nationwide district/city index is not yet installed: choose a state to retrieve districts and use Explore to retrieve its mapped settlements. External provider response times cannot be guaranteed. Selected region limits results to the selected state, district or settlement.
+- About us is a separate static page at `/about` (or `/about/`, depending on the host); its navigation links open India or Explore (in 2D). The emblem retains its rings and uses a stylized India silhouette, not a survey-grade boundary.
+- Map credits start collapsed and open in an anchored popover without shifting the legend, information icon or map controls; the Sources dialog remains available in the footer. Verify attribution requirements before a public release.
+
+## Region picking
+
+Hover and click share a single picking routine. Rendered-feature queries are preferred; a missed query falls back to the visible original polygon geometry (projected roof rings in 3D and geographical point-in-polygon in 2D). A small edge tolerance is used last. Isolated-away regions remain unselectable. Projected rings are cached per camera position. The cursor remains a selection pointer over visible selectable geometry during wheel zoom; empty map space uses grab, and a held mouse or pen button uses grabbing. Hover visuals are deferred until camera movement settles.
+
+## Data and limitations
+
+- State and district geometry: Vardhan Maps, with community boundary fallbacks (GeoDataViewer and India Maps Data). These are not verified official survey boundaries.
+- City and town coordinates: OpenStreetMap contributors through Overpass, ODbL. The map includes source attribution and a Sources dialog.
+- National statistics: historical Census 2011 figures. Missing regional demographic records remain unavailable.
+- Place polygons and a comprehensive settlement database have not been imported; city/town isolation displays a location marker rather than an invented boundary.
+- Decorative 3D height is not terrain elevation or population. External data availability, coverage, accuracy and licensing must be checked before public deployment.
+
+## Verification
+
+The release passed JavaScript syntax validation and Chromium regression tests with synthetic boundaries and a mocked MapLibre API. Tests additionally cover both 2D defaults, national hover, scoped search, loading/error statuses, fixed attribution positioning on desktop and mobile, the static HTTP About route and page layout, selected-region right-drag rotation, and delayed district-source loading. Tests cover missed rendered-feature queries with synthetic Madhya Pradesh geometry, projected 3D roof picking, cursor recovery after camera movement, navigation, state/district/place isolation, back/reset, hover restrictions, grid redraw, sidebar resizing, mobile width and cross-district search. Live network retrieval and real WebGL rendering were not revalidated in the release environment.
+
+To reproduce the optional offline tests:
+
+```bash
+python -m pip install playwright
+python -m playwright install chromium
+python tests/test_interactions.py
+```
+
+If using a system Chromium installation, set the `CHROMIUM_PATH` environment variable to its executable path. Tests use synthetic fixtures only; they never become production map data.
