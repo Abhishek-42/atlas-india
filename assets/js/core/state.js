@@ -1,0 +1,14 @@
+'use strict';
+const $ = id => document.getElementById(id);
+const motion = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 1000;
+let map, states = EMPTY, districts = EMPTY;
+let selectedState = null, selectedDistrict = null, selectedPlace = null, hover = null;
+let is3D = false, ready = false, requestId = 0, districtError = '';
+let sourceName = 'Boundary provider not loaded';
+let mode = 'national', places = EMPTY, placeError = '', districtSource = '', cityController;
+let floor = 2, resizeTimer, nationalBounds, gridSignature = "";
+let sidebarResizing = false, resizingMap = false, lastMapWidth = 0, lastMapHeight = 0;
+let surfaceHover = null;
+let pointer = null, dragging = false, hoverFrame = 0, glowTarget = null, glowProgress = 0, panCorrecting = false;
+const districtCache = new Map(), cityCache = new Map(), districtRequests = new Map();
+let districtsPending = false, placesPending = false, initialDataPending = true;

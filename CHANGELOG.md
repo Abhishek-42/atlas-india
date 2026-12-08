@@ -50,3 +50,10 @@ The approved themes, map isolation hierarchy, cursor behavior and 3D outline sty
 - Keep the About navigation at `/about`; directory-index hosts may redirect to `/about/`.
 - Use a standard static server in offline regression tests. Python remains optional for local testing only.
 - Preserve the HTML, CSS, JavaScript and approved design unchanged. No platform-specific deployment configuration is included.
+
+## V1.0 — internal architecture refactor
+
+- Split JavaScript and CSS by responsibility, retaining statement and cascade order.
+- Reserved folders for future map and information data and offline processing.
+- Updated regression tests to exercise individual assets in manifest order and check static HTTP paths.
+- No intended changes to appearance, functionality, data providers or public version.

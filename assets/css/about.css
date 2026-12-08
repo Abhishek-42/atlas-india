@@ -1,0 +1,19 @@
+/* Shared navigation and independent editorial About page. */
+.nav a { position: relative; display: flex; align-items: center; padding: 0 2px; white-space: nowrap; font-size: 12px; color: var(--muted); text-decoration: none; transition: color .2s; }
+.nav a:hover, .nav a.nav-active { color: var(--gold); }
+.about-atlas { height: auto; min-height: 100svh; }
+.about-edition { justify-self: end; color: var(--muted); font-size: 10px; letter-spacing: .14em; }
+.about-page { flex: 1; width: min(1120px, 100%); margin-inline: auto; padding: clamp(40px, 7vw, 100px) clamp(24px, 5vw, 70px); }
+.about-hero { padding-bottom: 48px; border-bottom: 1px solid var(--line); }
+.about-hero h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(58px, 8vw, 116px); line-height: .98; margin: 24px 0; letter-spacing: -.04em; }
+.about-hero h1 span { color: var(--gold); }
+.about-lead { max-width: 640px; font-size: clamp(17px, 2vw, 23px); line-height: 1.65; color: var(--muted); }
+.about-link { display: inline-block; padding: 10px 0; border-bottom: 1px solid var(--gold); color: var(--gold); text-decoration: none; }
+.about-content { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 48px; }
+.about-content section { padding: 32px 0; border-bottom: 1px solid var(--line); }
+.about-content h2 { font: 400 clamp(26px, 3vw, 38px)/1.15 var(--serif); margin: 14px 0; }
+.about-content p { color: var(--muted); line-height: 1.8; margin: 0 0 12px; }
+.about-content strong { color: var(--ink); font-weight: 500; }
+.about-sources { display: flex; flex-wrap: wrap; gap: 10px 18px; }
+.about-sources a, .about-atlas .footer a { color: var(--gold); text-underline-offset: 4px; }
+@media (max-width: 760px) { .about-content { grid-template-columns: 1fr; } .about-edition { display: none; } .about-atlas .masthead { grid-template-columns: 1fr; } .about-atlas .nav { grid-column: 1; } .about-hero { padding-bottom: 30px; } }

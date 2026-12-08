@@ -22,7 +22,25 @@ with sync_playwright() as p:
   elif 'overpass' in u:r.fulfill(json={'elements':[{'id':12,'lon':73.5,'lat':26.5,'tags':{'name':'Jaipur test','place':'city'}}]},headers={'Access-Control-Allow-Origin':'*'})
   elif '127.0.0.1' in u:r.continue_()
   else:r.fulfill(status=200,body='')
- page.route('**/*',route);html=Path(root+'/index.html').read_text();import re;html=re.sub(r'<link[^>]*>','',html);html=re.sub(r'<script[^>]*></script>','',html);page.set_content(html);page.add_style_tag(content=Path(root+'/style.css').read_text());page.add_script_tag(content=stub);module='export const states='+json.dumps(states)+';export async function loadDistricts(){return '+json.dumps(districts)+';}';import urllib.parse;js=Path(root+'/script.js').read_text().replace('https://esm.sh/vardhan-maps@0.21.0/data','data:text/javascript,'+urllib.parse.quote(module,safe=''));page.add_script_tag(content="window.fetch=async()=>({ok:true,json:async()=>({elements:[{id:12,lon:73.5,lat:26.5,tags:{name:'Jaipur test',place:'city'}}]})});");page.add_script_tag(content=js);page.wait_for_function("document.querySelector('#map-status').textContent.includes('36 regions')")
+ # Inject the individual local assets in their HTML/CSS manifest order so
+ # browser tests remain offline even where browser navigation is blocked.
+ import re, urllib.parse
+ def add_atlas_styles(target):
+  manifest=Path(root+'/style.css').read_text()
+  for asset in re.findall(r'@import url\("([^"]+)"\);',manifest):
+   target.add_style_tag(content=Path(root,asset).read_text())
+ page.route('**/*',route)
+ html=Path(root+'/index.html').read_text()
+ scripts=re.findall(r'<script defer src="(assets/js/[^"]+)"></script>',html)
+ assert scripts and scripts[-1]=='assets/js/main.js'
+ html=re.sub(r'<link[^>]*>','',html);html=re.sub(r'<script[^>]*></script>','',html)
+ page.set_content(html);add_atlas_styles(page);page.add_script_tag(content=stub)
+ module='export const states='+json.dumps(states)+';export async function loadDistricts(){return '+json.dumps(districts)+';}'
+ page.add_script_tag(content="window.fetch=async()=>({ok:true,json:async()=>({elements:[{id:12,lon:73.5,lat:26.5,tags:{name:'Jaipur test',place:'city'}}]})});")
+ for asset in scripts:
+  js=Path(root,asset).read_text().replace('https://esm.sh/vardhan-maps@0.21.0/data','data:text/javascript,'+urllib.parse.quote(module,safe=''))
+  page.add_script_tag(content=js)
+ page.wait_for_function("document.querySelector('#map-status').textContent.includes('36 regions')")
  print('desktop',page.locator('.map-stage').bounding_box())
  assert page.locator('.nav button, .nav a').count()==3
  assert page.locator('.brand').inner_text().startswith('India Geo Atlas')
@@ -42,11 +60,11 @@ with sync_playwright() as p:
   assert response.status==200 and response.geturl().rstrip('/').endswith('/about')
   about_html=response.read().decode()
  # Verify shared assets and static entry points with no custom routing server.
- for path in ('/', '/?view=explore', '/about/', '/style.css', '/script.js'):
+ for path in ('/', '/?view=explore', '/about/', '/style.css', '/assets/js/main.js', '/assets/css/base.css'):
   with urllib.request.build_opener(urllib.request.ProxyHandler({})).open(base+path) as response:
    assert response.status==200 and response.read(1)
  about=browser.new_page(viewport={'width':1513,'height':740})
- about.set_content(re.sub(r'<link[^>]*>','',about_html));about.add_style_tag(content=Path(root+'/style.css').read_text())
+ about.set_content(re.sub(r'<link[^>]*>','',about_html));add_atlas_styles(about)
  assert about.locator('h1').inner_text()=='India, in detail.'
  assert about.locator('#map').count()==0
  assert about.locator('nav a',has_text='Explore').get_attribute('href')=='/?view=explore'

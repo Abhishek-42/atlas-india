@@ -14,14 +14,22 @@ Open http://localhost:8000 in a modern WebGL-capable browser. The application is
 
 ## Project structure
 
-| File | Responsibility |
-| --- | --- |
-| `index.html` | Semantic page layout, navigation, sidebar, map controls and dialogs |
-| `style.css` | Responsive layout, navy/gold and teal themes, sidebar resizing and animations |
-| `script.js` | Data retrieval and caching, map rendering, camera, visibility, selection, search and controls |
-| `tests/test_interactions.py` | Optional offline browser regression suite |
-| `about/index.html` | Independent About page with shared navigation |
-| `CHANGELOG.md` | Release changes |
+| Path | Responsibility |
+|---|---|
+| `index.html`, `about/index.html` | Original page markup and routes |
+| `style.css` | Ordered CSS entry point shared by both pages |
+| `assets/css/` | Styles separated by area; original cascade order retained |
+| `assets/js/core/` | Configuration, shared state and common helpers |
+| `assets/js/data/` | Remote data providers and normalization |
+| `assets/js/map/` | Rendering, camera, grid, picking, hover and navigation |
+| `assets/js/ui/` | Sidebar, search, directory, controls and attribution |
+| `assets/js/main.js` | Application startup and error handling |
+| `data/map_data/`, `data/info_data/` | Reserved for future datasets; not loaded yet |
+| `tools/` | Reserved for future offline data preparation |
+| `docs/ARCHITECTURE.md` | Development guide and dependency notes |
+| `tests/` | Optional offline browser regression suite |
+
+This is an internal reorganization of V1.0, not a new feature release. Ordered deferred classic scripts and CSS imports require no bundler or server-side runtime. See [architecture notes](docs/ARCHITECTURE.md) before changing load order.
 
 The application uses plain HTML, CSS and JavaScript with MapLibre GL JS 4.7.1. The custom roof outline projection relies on this pinned MapLibre version; test real rendering before upgrading it.
 

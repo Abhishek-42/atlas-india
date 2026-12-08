@@ -1,0 +1,10 @@
+/* Credits popover: reserve a fixed footprint, independent of expanded text. */
+.map-meta { right: 15px; bottom: 12px; display: block; width: 22px; height: 22px; max-width: none; }
+.map-meta .map-legend { position: absolute; right: 38px; bottom: 0; width: max-content; max-width: min(470px, calc(100vw - 85px)); min-height: 22px; align-content: center; }
+.atlas-attribution { width: 22px; height: 22px; max-width: none; }
+.attribution-text { position: absolute; right: 54px; bottom: 34px; width: min(360px, calc(100vw - 100px)); max-width: none; margin: 0; padding: 13px 15px; background: var(--bg); overflow-wrap: anywhere; }
+.attribution-text a { display: inline; line-height: 1.8; }
+.map-tools { bottom: 82px; }
+@media (max-width: 1100px) { .map-meta .map-legend { bottom: 27px; right: 0; } .attribution-text { bottom: 58px; } }
+@media (max-width: 760px) { .map-meta { right: 12px; } .map-meta .map-legend { display: none; } .attribution-text { right: 44px; bottom: 32px; width: min(320px, calc(100vw - 75px)); } }
+

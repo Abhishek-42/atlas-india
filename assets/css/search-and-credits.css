@@ -1,0 +1,19 @@
+/* Release polish: compact data credits, search scopes and original emblem. */
+.brand .brand-india { fill: currentColor; fill-opacity: .28; stroke-width: .85; stroke-linejoin: round; }
+.search-panel { position: absolute; top: 100%; right: 0; width: min(350px, calc(100vw - 32px)); background: var(--bg); border: 1px solid var(--line); box-shadow: 0 12px 30px #0005; }
+.search-panel .results { position: static; width: 100%; max-height: 300px; border: 0; box-shadow: none; background: transparent; }
+.search-filters { display: flex; flex-wrap: wrap; gap: 5px; padding: 10px; border-bottom: 1px solid var(--line); }
+.search-filters button { color: var(--muted); border: 1px solid var(--line); border-radius: 3px; padding: 5px 7px; font-size: 10px; }
+.search-filters button[aria-pressed="true"] { color: var(--gold); border-color: var(--gold); background: color-mix(in srgb, var(--gold) 12%, transparent); }
+.search-filters button:hover { color: var(--gold); }
+.map-meta { position: absolute; bottom: 10px; right: 15px; z-index: 5; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; max-width: calc(100% - 30px); pointer-events: none; }
+.atlas-attribution { position: relative; font-size: 10px; color: var(--muted); pointer-events: auto; max-width: 100%; }
+.atlas-attribution summary { display: grid; place-items: center; width: 22px; height: 22px; margin-left: auto; list-style: none; border: 1px solid var(--line); border-radius: 50%; background: var(--bg); color: var(--gold); cursor: pointer; font: 600 12px Georgia, serif; }
+.atlas-attribution summary::-webkit-details-marker { display: none; }
+.attribution-text { width: max-content; max-width: min(360px, calc(100vw - 44px), 100%); margin-top: 6px; padding: 10px 12px; line-height: 1.6; border: 1px solid var(--line); background: var(--bg); box-shadow: 0 8px 22px #0004; }
+.attribution-text a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.attribution-text a:hover { color: var(--gold); }
+.map-meta .map-legend { position: static; flex-wrap: wrap; justify-content: flex-end; }
+.composition.resizing .map-stage, .composition.resizing #map, .composition.resizing .map-grid, .composition.resizing .map-roofs { transition: none !important; }
+@media (max-width: 760px) { .nav { gap: 20px; } .map-meta { right: 12px; } .map-hint { padding-right: 26px; } }
+

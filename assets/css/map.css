@@ -1,0 +1,142 @@
+.map-stage {
+  position: relative;
+  min-height: 630px;
+  overflow: hidden;
+  isolation: isolate;
+  background: radial-gradient(ellipse at 48% 44%, #23364a 0%, var(--map) 57%, #101d2b 100%);
+}
+
+#map {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* The grid is behind the transparent WebGL canvas, not an input overlay. */
+
+.map-grid {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.map-heading {
+  position: absolute;
+  top: 28px;
+  left: 24px;
+  z-index: 3;
+  pointer-events: none;
+  color: var(--gold);
+}
+
+.map-heading small {
+  display: block;
+  color: var(--muted);
+  margin-left: 13px;
+  letter-spacing: .04em;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.status-dot {
+  display: inline-block;
+  height: 5px;
+  width: 5px;
+  background: var(--gold);
+  border-radius: 50%;
+  vertical-align: 2px;
+  margin-right: 8px;
+}
+
+.map-tools {
+  position: absolute;
+  right: 16px;
+  bottom: 72px;
+  z-index: 4;
+  border: 1px solid var(--line);
+  background: #132232ed;
+  display: grid;
+}
+
+.map-tools button {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  font-size: 19px;
+  color: var(--gold);
+  border-bottom: 1px solid var(--line);
+}
+
+.map-tools button:last-child {
+  border-bottom: 0;
+}
+
+.map-tools button:hover {
+  background: #c8aa7222;
+}
+
+#dimension {
+  font-size: 10px;
+  letter-spacing: .05em;
+}
+
+.map-caption {
+  position: absolute;
+  left: 22px;
+  bottom: 40px;
+  color: var(--gold);
+  z-index: 3;
+  pointer-events: none;
+}
+
+.map-hint {
+  position: absolute;
+  left: 22px;
+  bottom: 19px;
+  font-size: 10px;
+  color: var(--muted);
+  z-index: 3;
+  pointer-events: none;
+}
+
+.map-tooltip {
+  pointer-events: none;
+  position: absolute;
+  z-index: 5;
+  border: 1px solid var(--line);
+  background: #111e2cf5;
+  color: var(--ink);
+  padding: 8px 12px;
+  font-size: 12px;
+  box-shadow: 0 5px 20px #0004;
+}
+
+.map-error {
+  position: absolute;
+  z-index: 5;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(85%, 300px);
+  text-align: center;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  padding: 25px;
+}
+
+.map-error h2 {
+  font: 28px var(--serif);
+}
+
+.map-error p {
+  color: var(--muted);
+}
+
+.map-error button {
+  border: 1px solid var(--gold);
+  padding: 10px;
+  color: var(--gold);
+}
+

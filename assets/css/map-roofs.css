@@ -1,0 +1,30 @@
+/* Static 3D outlines and Explore theme */
+
+.map-roofs {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.atlas[data-mode="explore"] .map-stage {
+  background: radial-gradient(ellipse at 48% 42%,#193a44 0%,#102831 52%,#0b1a24 100%);
+}
+
+.atlas[data-mode="explore"] .swatch {
+  background: #47787a;
+  border-color: #83b6b3;
+}
+
+.atlas[data-mode="explore"] .swatch.selected {
+  background: #548d89;
+}
+
+.atlas[data-mode="explore"] .map-tooltip {
+  background: #10252def;
+  border-color: #7ac8ba66;
+  box-shadow: 0 6px 20px #05121b80;
+}
+

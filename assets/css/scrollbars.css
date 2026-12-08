@@ -1,0 +1,68 @@
+/* Atlas scrollbars: slim, theme-aware, without native arrow buttons. */
+:root {
+  --scroll-track: #111e2c;
+  --scroll-thumb: #8b7959;
+  --scroll-hover: #c8aa72;
+}
+
+:root:has(.atlas[data-mode="explore"]),
+.atlas[data-mode="explore"] {
+  --scroll-track: #10222b;
+  --scroll-thumb: #527f82;
+  --scroll-hover: #8ed3ce;
+}
+
+:root, .intro, .results, .drawer, .nav {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+}
+
+/* Chromium/Safari: finer control over the thumb, track and arrow buttons. */
+@supports selector(::-webkit-scrollbar) {
+  :root, .intro, .results, .drawer, .nav {
+    scrollbar-width: auto;
+    scrollbar-color: auto;
+  }
+
+  :is(:root, .intro, .results, .drawer, .nav)::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  :is(:root, .intro, .results, .drawer, .nav)::-webkit-scrollbar-track {
+    background: var(--scroll-track);
+  }
+
+  :is(:root, .intro, .results, .drawer, .nav)::-webkit-scrollbar-thumb {
+    background: var(--scroll-thumb);
+    border: 1px solid var(--scroll-track);
+    border-radius: 6px;
+  }
+
+  :is(:root, .intro, .results, .drawer, .nav)::-webkit-scrollbar-thumb:hover,
+  :is(:root, .intro, .results, .drawer, .nav)::-webkit-scrollbar-thumb:active {
+    background: var(--scroll-hover);
+  }
+
+  :is(:root, .intro, .results, .drawer, .nav)::-webkit-scrollbar-button {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  :is(:root, .intro, .results, .drawer, .nav)::-webkit-scrollbar-corner {
+    background: var(--scroll-track);
+  }
+}
+
+@media (forced-colors: active) {
+  :root, .intro, .results, .drawer, .nav {
+    scrollbar-width: auto;
+    scrollbar-color: auto;
+    --scroll-track: Canvas;
+    --scroll-thumb: CanvasText;
+    --scroll-hover: Highlight;
+  }
+}
+
+

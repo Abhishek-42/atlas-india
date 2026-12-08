@@ -1,0 +1,156 @@
+/* Resizable sidebar and world-space grid */
+
+.composition {
+  --sidebar-width: 310px;
+  grid-template-columns: var(--sidebar-width) 0 minmax(0,1fr);
+  position: relative;
+}
+
+.intro {
+  container-type: inline-size;
+  min-width: 0;
+  border-right: 0;
+  padding-inline: clamp(18px,2.1vw,34px);
+}
+
+.intro h1, .intro h1.long {
+  font-size: clamp(31px, 26cqi, 82px);
+  overflow-wrap: anywhere;
+  line-height: 1.02;
+}
+
+.intro h1.long {
+  font-size: clamp(27px, 18cqi, 62px);
+}
+
+.intro p {
+  max-width: 100%;
+}
+
+.intro .statistics h2 {
+  font-size: clamp(20px, 10cqi, 31px);
+}
+
+.intro-content {
+  margin-top: 28px;
+  margin-bottom: 23px;
+}
+
+.directory-link {
+  text-align: left;
+  align-self: flex-start;
+  padding: 9px 0 3px;
+  margin-top: 4px;
+  color: var(--gold);
+  font-size: 11px;
+  border-bottom: 1px solid var(--line);
+}
+
+.directory-link span {
+  margin-left: 8px;
+}
+
+.directory-link:hover {
+  border-color: var(--gold);
+}
+
+.sidebar-resizer {
+  position: relative;
+  width: 14px;
+  margin-left: -7px;
+  z-index: 8;
+  cursor: col-resize;
+  touch-action: none;
+  outline-offset: -2px;
+}
+
+.sidebar-resizer::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 6px;
+  width: 1px;
+  background: var(--line);
+  transition: background .16s, width .16s;
+}
+
+.sidebar-resizer::after {
+  content: '';
+  position: absolute;
+  top: calc(50% - 15px);
+  left: 4px;
+  width: 5px;
+  height: 30px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--bg);
+  transition: border-color .16s;
+}
+
+.sidebar-resizer:hover::before, .sidebar-resizer:focus-visible::before, .composition.resizing .sidebar-resizer::before {
+  background: var(--gold);
+  width: 2px;
+}
+
+.sidebar-resizer:hover::after, .sidebar-resizer:focus-visible::after, .composition.resizing .sidebar-resizer::after {
+  border-color: var(--gold);
+}
+
+body.sidebar-dragging {
+  cursor: col-resize;
+  user-select: none;
+}
+
+body.sidebar-dragging * {
+  cursor: col-resize !important;
+}
+
+.map-grid, .atlas[data-mode="explore"] .map-grid {
+  width: 100%;
+  height: 100%;
+  background: none;
+  mask-image: none;
+  pointer-events: none;
+}
+
+.footer-links {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.footer-links button {
+  font-size: 10px;
+  color: var(--muted);
+  padding: 2px 0;
+}
+
+.footer-links button:hover {
+  color: var(--gold);
+}
+
+@media (max-width:760px) {
+  .composition {
+    grid-template-columns: minmax(0,1fr);
+  }
+  .sidebar-resizer {
+    display: none;
+  }
+  .intro h1 {
+    font-size: 48px;
+  }
+  .intro h1.long {
+    font-size: clamp(28px,10cqi,42px);
+  }
+  .intro-content {
+    margin: 0;
+  }
+  .directory-link {
+    grid-row: 1;
+    justify-self: end;
+    margin: 0;
+  }
+  .footer-links {
+    gap: 12px;
+  }
+}
+

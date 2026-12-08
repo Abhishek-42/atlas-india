@@ -1,0 +1,8 @@
+/* Search status is independent of the result list. */
+.search-progress { display: flex; align-items: center; gap: 10px; }
+.search-spinner { display: inline-block; flex: 0 0 13px; width: 13px; height: 13px; border: 1px solid var(--line); border-top-color: var(--gold); border-right-color: var(--gold); border-radius: 50%; animation: search-spin .75s linear infinite; }
+@keyframes search-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .search-spinner { animation: none; } }
+.results button > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+.results button > span:last-child { max-width: 48%; text-align: right; overflow-wrap: anywhere; }
+

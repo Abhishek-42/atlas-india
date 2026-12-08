@@ -1,0 +1,151 @@
+.atlas {
+  min-height: calc(100svh - 40px);
+  margin: 20px;
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+}
+
+.masthead {
+  min-height: 84px;
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) auto minmax(220px, 1fr);
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  padding: 0 30px;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  width: max-content;
+  color: var(--gold);
+  font-size: 20px;
+  letter-spacing: .15em;
+  line-height: 1;
+}
+
+.brand svg {
+  width: 35px;
+  height: 35px;
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: .8;
+}
+
+.brand-sub {
+  display: block;
+  font-size: 8px;
+  letter-spacing: .2em;
+  margin-top: 8px;
+  color: var(--muted);
+}
+
+.nav {
+  height: 100%;
+  display: flex;
+  align-items: stretch;
+  gap: clamp(15px, 3vw, 44px);
+}
+
+.nav button {
+  position: relative;
+  padding: 0 2px;
+  white-space: nowrap;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.nav button:hover, .nav .nav-active {
+  color: var(--gold);
+}
+
+.nav .nav-active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--gold);
+}
+
+.search-wrap {
+  position: relative;
+  justify-self: end;
+  width: min(100%, 220px);
+  z-index: 10;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border-bottom: 1px solid var(--line);
+  padding: 9px 0;
+}
+
+.search svg, .map-tools svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+}
+
+.search input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: 12px;
+}
+
+.search input::placeholder {
+  color: var(--muted);
+}
+
+kbd {
+  border: 1px solid var(--line);
+  padding: 1px 5px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.results {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: max(100%, 245px);
+  max-height: 320px;
+  overflow: auto;
+  background: #192a3a;
+  border: 1px solid var(--line);
+  padding: 5px;
+  box-shadow: 0 12px 30px #0005;
+}
+
+.results button, .region-list button {
+  display: flex;
+  width: 100%;
+  text-align: left;
+  justify-content: space-between;
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+}
+
+.results button:hover, .region-list button:hover {
+  background: #c8aa7217;
+  color: var(--gold);
+}
+
+.results p {
+  padding: 8px;
+  color: var(--muted);
+}
+

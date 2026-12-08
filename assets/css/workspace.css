@@ -1,0 +1,417 @@
+/* Edge-to-edge workspace */
+
+.atlas {
+  margin: 0;
+  border: 0;
+  min-height: 100svh;
+  height: 100svh;
+}
+
+.masthead {
+  min-height: 74px;
+  padding: 0 30px;
+  grid-template-columns: minmax(250px,1fr) auto minmax(190px,1fr);
+}
+
+.brand {
+  font-size: 18px;
+  letter-spacing: .055em;
+}
+
+.brand-sub {
+  font-size: 8px;
+  letter-spacing: .19em;
+}
+
+.nav {
+  gap: clamp(15px,2.4vw,38px);
+}
+
+.nav button {
+  font-size: 12px;
+  transition: color .2s;
+}
+
+.composition {
+  grid-template-columns: clamp(240px, 22vw, 310px) minmax(0,1fr);
+  min-height: 0;
+  flex: 1;
+}
+
+.intro {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 28px clamp(20px,2.3vw,34px);
+  justify-content: flex-start;
+  gap: 0;
+  scrollbar-width: thin;
+}
+
+.intro-content {
+  margin: 42px 0 25px;
+}
+
+h1 {
+  font-size: clamp(56px,6vw,82px);
+  overflow-wrap: normal;
+  word-break: normal;
+  line-height: .98;
+  margin: 12px 0 15px;
+}
+
+h1.long {
+  font-size: clamp(28px,3.2vw,46px);
+  line-height: 1.04;
+}
+
+.intro p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.75;
+  max-width: none;
+}
+
+.statistics {
+  border: 0;
+  padding: 0;
+  margin: 0 0 24px;
+  justify-content: flex-start;
+}
+
+.statistics h2 {
+  font: 400 25px/1.12 var(--serif);
+  margin: 6px 0 12px;
+}
+
+.stat {
+  padding: 11px 0 10px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.stat-value {
+  font-size: 29px;
+}
+
+.stat-label {
+  margin: 0;
+  font-size: 10px;
+}
+
+.intro .stats-note {
+  font-size: 10px;
+  padding-top: 9px;
+}
+
+.reference {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.map-stage {
+  min-height: 0;
+  transition: background .35s ease;
+}
+
+.map-heading {
+  top: 25px;
+  left: 28px;
+}
+
+.map-heading small {
+  max-width: 350px;
+}
+
+.map-tools {
+  right: 25px;
+  bottom: 78px;
+}
+
+.map-tools button {
+  width: 40px;
+  height: 40px;
+  transition: background .18s,color .18s;
+}
+
+.map-caption {
+  left: 28px;
+  bottom: 38px;
+}
+
+.map-hint {
+  left: 28px;
+  bottom: 19px;
+}
+
+.map-legend {
+  position: absolute;
+  right: 83px;
+  bottom: 29px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 10px;
+  pointer-events: none;
+}
+
+.map-legend .swatch.selected {
+  margin-left: 10px;
+}
+
+.city-key {
+  width: 7px;
+  height: 7px;
+  background: #eaf8f0;
+  border-radius: 50%;
+  margin-left: 10px;
+}
+
+.map-back {
+  position: absolute;
+  top: 79px;
+  left: 28px;
+  z-index: 4;
+  padding: 10px 13px;
+  border: 1px solid var(--line);
+  background: #111e2ce8;
+  color: var(--gold);
+  font-size: 12px;
+  transition: background .2s;
+}
+
+.map-back:hover {
+  background: #25384a;
+}
+
+.place-card {
+  position: absolute;
+  top: 78px;
+  right: 25px;
+  z-index: 5;
+  width: min(235px,60%);
+  padding: 18px;
+  background: #102733f2;
+  border: 1px solid #7bb8b66b;
+  box-shadow: 0 10px 30px #0003;
+  animation: panel-in .25s ease both;
+}
+
+.place-card button {
+  float: right;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--muted);
+}
+
+.place-card h2 {
+  font: 30px/1.1 var(--serif);
+  margin: 8px 0;
+}
+
+.place-card p {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 0;
+}
+
+.footer {
+  min-height: 34px;
+  padding: 7px 30px;
+  font-size: 8px;
+}
+
+.atlas[data-mode="explore"] {
+  --gold: #8ed3ce;
+  --line: #81c6c42b;
+  --bg: #10222b;
+  --map: #102831;
+}
+
+.atlas[data-mode="explore"] .map-stage {
+  background: radial-gradient(ellipse at 50% 48%,#1b4148 0%,#132c35 52%,#10222b 100%);
+}
+
+.atlas[data-mode="explore"] .swatch {
+  background: #316a70;
+  border-color: #a4ded7;
+}
+
+.atlas[data-mode="explore"] .swatch.selected {
+  background: #80c8bf;
+}
+
+.atlas[data-mode="explore"] .map-tools {
+  background: #102831ee;
+}
+
+.atlas[data-mode="explore"] .intro, .atlas[data-mode="explore"] .masthead {
+  background: #10222b;
+}
+
+.intro-content.refresh {
+  animation: panel-in .3s ease both;
+}
+
+@keyframes panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-height: 790px) and (min-width: 761px) {
+  .intro {
+    padding-block: 22px;
+  }
+  .intro-content {
+    margin: 24px 0 18px;
+  }
+  .statistics {
+    margin-bottom: 14px;
+  }
+  .reference {
+    padding-top: 4px;
+  }
+}
+
+@media (max-width: 1050px) {
+  .masthead {
+    padding-inline: 18px;
+    grid-template-columns: minmax(190px,1fr) auto minmax(135px,1fr);
+    gap: 12px;
+  }
+  .brand {
+    font-size: 15px;
+  }
+  .brand svg {
+    width: 29px;
+  }
+  .nav {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 760px) {
+  .atlas {
+    height: auto;
+    min-height: 100svh;
+  }
+  .masthead {
+    grid-template-columns: 1fr minmax(100px, .7fr);
+    padding: 14px 16px 0;
+    gap: 12px;
+  }
+  .nav {
+    height: 38px;
+    gap: 20px;
+    overflow-x: auto;
+  }
+  .composition {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+  }
+  .intro {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 10px;
+  }
+  .intro-content {
+    margin: 0;
+  }
+  .intro h1 {
+    font-size: 48px;
+  }
+  .intro h1.long {
+    font-size: 34px;
+  }
+  .intro .statistics {
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+  .statistics h2 {
+    font-size: 22px;
+    margin: 4px 0 8px;
+  }
+  .statistics #stats {
+    gap: 8px;
+  }
+  .stat {
+    display: block;
+  }
+  .stat-value {
+    font-size: 25px;
+  }
+  .stat-label {
+    margin-top: 4px;
+  }
+  .map-stage {
+    height: 66svh;
+    min-height: 420px;
+  }
+  .map-legend {
+    display: none;
+  }
+  .map-heading,.map-back,.map-caption,.map-hint {
+    left: 15px;
+  }
+  .map-tools {
+    right: 12px;
+  }
+  .map-hint {
+    max-width: 80%;
+  }
+  .footer {
+    padding-inline: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+.map-tools button:disabled {
+  color: #a0aab25c;
+  cursor: default;
+  background: transparent;
+}
+
+.intro h1 {
+  hyphens: none;
+}
+
+.intro h1.long {
+  overflow-wrap: normal;
+}
+
+@media(max-width:760px) {
+  .intro h1.long {
+    font-size: clamp(25px,6vw,40px);
+  }
+  .brand {
+    gap: 7px;
+  }
+  .brand svg {
+    flex: none;
+    width: 25px;
+  }
+  .brand {
+    letter-spacing: .025em;
+  }
+  .search-wrap {
+    width: 100%;
+  }
+}
+
