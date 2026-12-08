@@ -50,7 +50,7 @@ function drawRoofs() {
     if (!is3D || !m || !maplibregl.MercatorCoordinate)
         return;
     const regions = visibleRegions();
-    const height = baseHeight(Math.max(2, Math.min(15, zoom))), view = map.getBounds();
+    const height = baseHeight(Math.max(2, Math.min(atlasPreviewActive ? 18 : 15, zoom))), view = map.getBounds();
     const project = (x, y, z) => { const q = m[3] * x + m[7] * y + m[11] * z + m[15]; if (q <= 0)
         return null; return [(m[0] * x + m[4] * y + m[8] * z + m[12]) / q * w * .5 + w * .5, h * .5 - (m[1] * x + m[5] * y + m[9] * z + m[13]) / q * h * .5]; };
     function path(feature, meters) {

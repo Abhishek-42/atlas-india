@@ -1,6 +1,6 @@
-# India Geo Atlas — v1.0
+# India Geo Atlas — v1.1
 
-The first finalized frontend release of India Geo Atlas, based on the approved V7 design. This is an interactive geographical atlas frontend, not yet the complete national settlement database.
+V1.1 adds bundled nationwide state and district boundaries, with six levels of detail, shared-edge optimized geometry and full-resolution Explore district isolation. This is an interactive geographical atlas frontend, not yet the complete national settlement database.
 
 ## Getting started
 
@@ -10,7 +10,7 @@ Extract the release archive and open its directory. Run:
 python -m http.server 8000
 ```
 
-Open http://localhost:8000 in a modern WebGL-capable browser. The application is a static multi-page site, served directly from the project root. The About page is provided by `about/index.html`; hosts may serve `/about` directly or redirect it to `/about/`. Python is optional for local preview only; no persistent server process or server-side runtime is required by the application. No npm installation, build step or API key is needed. Internet access is required for the map library, fonts and geographical datasets.
+Open http://localhost:8000 in a modern WebGL-capable browser. The application is a static multi-page site, served directly from the project root. The About page is provided by `about/index.html`; hosts may serve `/about` directly or redirect it to `/about/`. Python is optional for local preview only; no persistent server process or server-side runtime is required by the application. No npm installation, build step or API key is needed. Internet access is required for the map library and fonts; administrative geometry is bundled.
 
 ## Project structure
 
@@ -20,16 +20,16 @@ Open http://localhost:8000 in a modern WebGL-capable browser. The application is
 | `style.css` | Ordered CSS entry point shared by both pages |
 | `assets/css/` | Styles separated by area; original cascade order retained |
 | `assets/js/core/` | Configuration, shared state and common helpers |
-| `assets/js/data/` | Remote data providers and normalization |
+| `assets/js/data/` | Bundled boundary LOD loader and legacy providers |
 | `assets/js/map/` | Rendering, camera, grid, picking, hover and navigation |
 | `assets/js/ui/` | Sidebar, search, directory, controls and attribution |
 | `assets/js/main.js` | Application startup and error handling |
-| `data/map_data/`, `data/info_data/` | Reserved for future datasets; not loaded yet |
-| `tools/` | Reserved for future offline data preparation |
+| `data/map_data/`, `data/info_data/` | Bundled boundary assets; information datasets reserved |
+| `tools/` | Offline boundary preparation and verification |
 | `docs/ARCHITECTURE.md` | Development guide and dependency notes |
 | `tests/` | Optional offline browser regression suite |
 
-This is an internal reorganization of V1.0, not a new feature release. Ordered deferred classic scripts and CSS imports require no bundler or server-side runtime. See [architecture notes](docs/ARCHITECTURE.md) before changing load order.
+V1.1 retains the static application architecture. Ordered deferred classic scripts and CSS imports require no bundler or server-side runtime. See [architecture notes](docs/ARCHITECTURE.md) before changing load order.
 
 The application uses plain HTML, CSS and JavaScript with MapLibre GL JS 4.7.1. The custom roof outline projection relies on this pinned MapLibre version; test real rendering before upgrading it.
 
@@ -55,10 +55,10 @@ Hover and click share a single picking routine. Rendered-feature queries are pre
 
 ## Data and limitations
 
-- State and district geometry: Vardhan Maps, with community boundary fallbacks (GeoDataViewer and India Maps Data). These are not verified official survey boundaries.
-- City and town coordinates: OpenStreetMap contributors through Overpass, ODbL. The map includes source attribution and a Sources dialog.
+- Default state and district geometry: Survey of India-derived July 2024 community mirror, 1:1,000,000 source scale. LOD 1–5 use matching shared-edge coverage; LOD 6 preserves isolated district source geometry. See [boundary release notes](docs/BOUNDARY_RELEASE.md) for provenance, limits and publication status. Legacy providers are available with `?boundaryPreview=0`.
+- Default V1.1 has no verified city or town polygons; no point substitutes are displayed. Legacy mode can retrieve OSM settlement coordinates.
 - National statistics: historical Census 2011 figures. Missing regional demographic records remain unavailable.
-- Place polygons and a comprehensive settlement database have not been imported; city/town isolation displays a location marker rather than an invented boundary.
+- Place polygons and a comprehensive settlement database have not been imported; city/town isolation is unavailable in the default V1.1 boundary mode.
 - Decorative 3D height is not terrain elevation or population. External data availability, coverage, accuracy and licensing must be checked before public deployment.
 
 ## Verification
@@ -74,3 +74,7 @@ python tests/test_interactions.py
 ```
 
 If using a system Chromium installation, set the `CHROMIUM_PATH` environment variable to its executable path. Tests use synthetic fixtures only; they never become production map data.
+
+## V1.1 boundary verification
+
+The optimized tiers passed nationwide coverage and parent-child consistency checks; the owner reported successful final local browser acceptance. Source gaps and administrative currency remain limitations. Run `node tests/test_boundary_lod.cjs` for the mocked LOD state-machine regression suite, and `python tools/verify_boundary_release.py` with the boundary-tool dependencies for geometry validation.

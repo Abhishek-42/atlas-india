@@ -1,0 +1,75 @@
+{
+  "method": "1m precision noded nationwide district coverage, coverage_simplify, state dissolve from same tier",
+  "source_full_coordinates_unchanged": true,
+  "parent_metadata_corrections": [
+    {
+      "id": 10704,
+      "from": "districts/1012/full/10704.geojson",
+      "to": "districts/1011/full/10704.geojson",
+      "reason": "100% spatial containment in source state-layer record 1011; source parent label inconsistent"
+    },
+    {
+      "id": 10705,
+      "from": "districts/1012/full/10705.geojson",
+      "to": "districts/1011/full/10705.geojson",
+      "reason": "100% spatial containment in source state-layer record 1011; source parent label inconsistent"
+    }
+  ],
+  "normalization_sum_symmetric_difference_m2": 68920803.81482542,
+  "normalization_max_feature_fraction": 0.0018158726829750954,
+  "source_overlap_faces": 366,
+  "unowned_faces_preserved": 459,
+  "levels": [
+    {
+      "level": 1,
+      "state_features": 40,
+      "district_features": 742,
+      "state_coordinates": 11723,
+      "district_coordinates": 29852,
+      "state_and_district_coverage_valid": true,
+      "parent_child_exact_dissolve": true,
+      "coverage_valid_100m_projected": false
+    },
+    {
+      "level": 2,
+      "state_features": 40,
+      "district_features": 742,
+      "state_coordinates": 19737,
+      "district_coordinates": 61434,
+      "state_and_district_coverage_valid": true,
+      "parent_child_exact_dissolve": true,
+      "coverage_valid_100m_projected": false
+    },
+    {
+      "level": 3,
+      "state_features": 40,
+      "district_features": 742,
+      "state_coordinates": 37907,
+      "district_coordinates": 131694,
+      "state_and_district_coverage_valid": true,
+      "parent_child_exact_dissolve": true,
+      "coverage_valid_100m_projected": false
+    },
+    {
+      "level": 4,
+      "state_features": 40,
+      "district_features": 742,
+      "state_coordinates": 86114,
+      "district_coordinates": 314143,
+      "state_and_district_coverage_valid": true,
+      "parent_child_exact_dissolve": true,
+      "coverage_valid_100m_projected": false
+    },
+    {
+      "level": 5,
+      "state_features": 40,
+      "district_features": 742,
+      "state_coordinates": 175250,
+      "district_coordinates": 642329,
+      "state_and_district_coverage_valid": true,
+      "parent_child_exact_dissolve": true,
+      "coverage_valid_100m_projected": false
+    }
+  ],
+  "publication_ready": false
+}

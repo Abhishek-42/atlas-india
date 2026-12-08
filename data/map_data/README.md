@@ -1,3 +1,3 @@
-# data/map_data
+# Bundled administrative boundaries
 
-Future verified boundary geometries and zoom-dependent tiles. No new datasets are included or loaded by V1.0.
+V1.1 uses the Survey of India-derived July 2024 community mirror. See [source, methods, publication status and limitations](../../docs/BOUNDARY_RELEASE.md). LOD 1–5 are optimized nationwide coverage; LOD 6 consists of individually selected original district geometries. No verified settlement polygons are included.

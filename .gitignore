@@ -1,0 +1,10 @@
+
+
+# Local-only candidate geometry; do not publish until rights and topology cleared.
+data/map_data/states/*.geojson
+data/map_data/districts/[0-9]*/
+data/map_data/manifest.json
+
+# Local Python/build caches
+__pycache__/
+*.pyc

@@ -57,7 +57,7 @@ function pickingProjection() {
     const w = canvas.clientWidth, h = canvas.clientHeight;
     if (!is3D || !m || !w || !h || !maplibregl.MercatorCoordinate)
         return null;
-    const height = baseHeight(Math.max(2, Math.min(15, map.getZoom())));
+    const height = baseHeight(Math.max(2, Math.min(atlasPreviewActive ? 18 : 15, map.getZoom())));
     const signature = [w, h, height, ...m].join('|');
     if (signature !== pickingCamera) {
         pickingCamera = signature;

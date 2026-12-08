@@ -3,14 +3,14 @@
 function updateZoomButtons() { if (!ready)
     return; $('zoom-out').disabled = map.getZoom() <= floor + .015; $('zoom-in').disabled = map.getZoom() >= map.getMaxZoom() - .015; }
 // Stable, opaque 3D surfaces: only the camera zoom controls height.
-const ROOF_STOPS = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15];
+const ROOF_STOPS = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18];
 const baseHeight = (zoom, style = mode) => (style === 'explore' ? 10500 : 11500) * Math.pow(2, 4 - zoom);
 function heightFor() {
     return ['interpolate', ['exponential', .5], ['zoom'], ...ROOF_STOPS.flatMap(z => [z, baseHeight(z)])];
 }
 const emphasis = ['number', ['feature-state', 'emphasis'], 0];
 function addRegionLayer(id, data, attribution) {
-    map.addSource(id, { type: 'geojson', data, attribution });
+    map.addSource(id, { type: 'geojson', data, attribution, ...(atlasPreviewActive ? { tolerance: 0, maxzoom: 18 } : {}) });
     map.addLayer({ id: `${id}-flat`, type: 'fill', source: id, paint: { 'fill-color': colorFor(true), 'fill-opacity': 1, 'fill-antialias': true } });
     map.addLayer({ id: `${id}-surface`, type: 'fill-extrusion', source: id, paint: { 'fill-extrusion-color': colorFor(false, true), 'fill-extrusion-height': heightFor(), 'fill-extrusion-height-transition': { duration: 0 }, 'fill-extrusion-base': 0, 'fill-extrusion-opacity': 1, 'fill-extrusion-vertical-gradient': true } });
     map.addLayer({ id: `${id}-outline`, type: 'line', source: id, layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': PALETTES[mode].outline, 'line-width': id === 'states' ? 1 : .6, 'line-opacity': .8 } });

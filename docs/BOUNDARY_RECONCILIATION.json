@@ -1,0 +1,647 @@
+{
+  "scope": "Only 616 complete polygon records recovered from malformed/truncated OSM district export. No missing-code inference for records absent from this partial input. No current official LGD roster supplied.",
+  "soi_coded_count": 731,
+  "osm_recovered_polygon_count": 616,
+  "osm_recovered_unique_lgd": 615,
+  "matching_lgd": 615,
+  "osm_only_codes": [],
+  "soi_not_seen_in_partial_osm": [
+    {
+      "code": "107",
+      "name": "JODHPUR",
+      "state": "RAJASTHAN"
+    },
+    {
+      "code": "13",
+      "name": "SRINAGAR",
+      "state": "JAMMU AND KASHMIR"
+    },
+    {
+      "code": "136",
+      "name": "CHITRAKOOT",
+      "state": "UTTAR PRADESH"
+    },
+    {
+      "code": "225",
+      "name": "EAST",
+      "state": "SIKKIM"
+    },
+    {
+      "code": "235",
+      "name": "LOWER DIBANG VALLEY",
+      "state": "ARUNACHAL PRADESH"
+    },
+    {
+      "code": "315",
+      "name": "KOLK>TA",
+      "state": "WEST BENGAL"
+    },
+    {
+      "code": "333",
+      "name": "JAMTARA",
+      "state": "JHARKHAND"
+    },
+    {
+      "code": "341",
+      "name": "SARAIKELA-KHARSAWAN",
+      "state": "JHARKHAND"
+    },
+    {
+      "code": "342",
+      "name": "SIMDEGA",
+      "state": "JHARKHAND"
+    },
+    {
+      "code": "360",
+      "name": "KENDRAPARHA",
+      "state": "ODISHA"
+    },
+    {
+      "code": "379",
+      "name": "JANJGIR - CHAMPA",
+      "state": "CHHATTISGARH"
+    },
+    {
+      "code": "390",
+      "name": "ANUPPUR",
+      "state": "MADHYA PRADESH"
+    },
+    {
+      "code": "391",
+      "name": "ASHOKNAGAR",
+      "state": "MADHYA PRADESH"
+    },
+    {
+      "code": "397",
+      "name": "BURHANPUR",
+      "state": "MADHYA PRADESH"
+    },
+    {
+      "code": "4",
+      "name": "DODA",
+      "state": "JAMMU AND KASHMIR"
+    },
+    {
+      "code": "44",
+      "name": "CHANDIGARH",
+      "state": "CHANDIGARH"
+    },
+    {
+      "code": "464",
+      "name": "DIU",
+      "state": "DADRA & NAGAR HAVELI & DAMAN & DIU"
+    },
+    {
+      "code": "553",
+      "name": "LAKSHADWEEP",
+      "state": "LAKSHADWEEP"
+    },
+    {
+      "code": "577",
+      "name": "KRISHNAGIRI",
+      "state": "TAMIL NADU"
+    },
+    {
+      "code": "599",
+      "name": "MAHE",
+      "state": "PUDUCHERRY"
+    },
+    {
+      "code": "6",
+      "name": "KARGIL",
+      "state": "LADAKH"
+    },
+    {
+      "code": "601",
+      "name": "YANAM",
+      "state": "PUDUCHERRY"
+    },
+    {
+      "code": "603",
+      "name": "NICOBAR",
+      "state": "ANDAMAN & NICOBAR"
+    },
+    {
+      "code": "606",
+      "name": "KHUNTI",
+      "state": "JHARKHAND"
+    },
+    {
+      "code": "607",
+      "name": "RAMGARH",
+      "state": "JHARKHAND"
+    },
+    {
+      "code": "612",
+      "name": "CHIRANG",
+      "state": "ASSAM"
+    },
+    {
+      "code": "613",
+      "name": "PAREN",
+      "state": "NAGALAND"
+    },
+    {
+      "code": "614",
+      "name": "KIPHIRE",
+      "state": "NAGALAND"
+    },
+    {
+      "code": "615",
+      "name": "LONGLENG",
+      "state": "NAGALAND"
+    },
+    {
+      "code": "616",
+      "name": "BAKSA",
+      "state": "ASSAM"
+    },
+    {
+      "code": "617",
+      "name": "UDALGURI",
+      "state": "ASSAM"
+    },
+    {
+      "code": "618",
+      "name": "KAMRUP METRO",
+      "state": "ASSAM"
+    },
+    {
+      "code": "62",
+      "name": "GURUGRAM",
+      "state": "HARYANA"
+    },
+    {
+      "code": "621",
+      "name": "RAMBAN",
+      "state": "JAMMU AND KASHMIR"
+    },
+    {
+      "code": "622",
+      "name": "KULGAM",
+      "state": "JAMMU AND KASHMIR"
+    },
+    {
+      "code": "623",
+      "name": "BANDIPURA",
+      "state": "JAMMU AND KASHMIR"
+    },
+    {
+      "code": "624",
+      "name": "SAMBA",
+      "state": "JAMMU AND KASHMIR"
+    },
+    {
+      "code": "625",
+      "name": "SHUPIYAN",
+      "state": "JAMMU AND KASHMIR"
+    },
+    {
+      "code": "626",
+      "name": "GANDERBAL",
+      "state": "JAMMU AND KASHMIR"
+    },
+    {
+      "code": "627",
+      "name": "RIASI",
+      "state": "JAMMU AND KASHMIR"
+    },
+    {
+      "code": "628",
+      "name": "ANJAW",
+      "state": "ARUNACHAL PRADESH"
+    },
+    {
+      "code": "633",
+      "name": "KASGANJ",
+      "state": "UTTAR PRADESH"
+    },
+    {
+      "code": "634",
+      "name": "TIRUPPUR",
+      "state": "TAMIL NADU"
+    },
+    {
+      "code": "636",
+      "name": "BIJAPUR",
+      "state": "CHHATTISGARH"
+    },
+    {
+      "code": "637",
+      "name": "NARAINPUR",
+      "state": "CHHATTISGARH"
+    },
+    {
+      "code": "638",
+      "name": "SINGRAULI",
+      "state": "MADHYA PRADESH"
+    },
+    {
+      "code": "639",
+      "name": "ALIRAJPUR",
+      "state": "MADHYA PRADESH"
+    },
+    {
+      "code": "640",
+      "name": "AMETHI",
+      "state": "UTTAR PRADESH"
+    },
+    {
+      "code": "642",
+      "name": "SUKMA",
+      "state": "CHHATTISGARH"
+    },
+    {
+      "code": "643",
+      "name": "KONDAGAON",
+      "state": "CHHATTISGARH"
+    },
+    {
+      "code": "644",
+      "name": "BALODA BAZAR",
+      "state": "CHHATTISGARH"
+    },
+    {
+      "code": "645",
+      "name": "GARIYABAND",
+      "state": "CHHATTISGARH"
+    },
+    {
+      "code": "646",
+      "name": "BALOD",
+      "state": "CHHATTISGARH"
+    },
+    {
+      "code": "647",
+      "name": "MUNGELI",
+      "state": "CHHATTISGARH"
+    },
+    {
+      "code": "648",
+      "name": "SURAJPUR",
+      "state": "CHHATTISGARH"
+    },
+    {
+      "code": "649",
+      "name": "BALRAMPUR",
+      "state": "CHHATTISGARH"
+    },
+    {
+      "code": "650",
+      "name": "BEMETARA",
+      "state": "CHHATTISGARH"
+    },
+    {
+      "code": "652",
+      "name": "KHOWAI",
+      "state": "TRIPURA"
+    },
+    {
+      "code": "653",
+      "name": "SEPAHIJALA",
+      "state": "TRIPURA"
+    },
+    {
+      "code": "654",
+      "name": "GOMATI",
+      "state": "TRIPURA"
+    },
+    {
+      "code": "655",
+      "name": "UNOKOTI",
+      "state": "TRIPURA"
+    },
+    {
+      "code": "656",
+      "name": "NORTH GARO HILLS",
+      "state": "MEGHALAYA"
+    },
+    {
+      "code": "657",
+      "name": "EAST JAINTIA HILLS",
+      "state": "MEGHALAYA"
+    },
+    {
+      "code": "658",
+      "name": "SOUTH WEST KHASI HILLS",
+      "state": "MEGHALAYA"
+    },
+    {
+      "code": "659",
+      "name": "SAMBHAL",
+      "state": "UTTAR PRADESH"
+    },
+    {
+      "code": "660",
+      "name": "SHAMLI",
+      "state": "UTTAR PRADESH"
+    },
+    {
+      "code": "661",
+      "name": "HAPUR",
+      "state": "UTTAR PRADESH"
+    },
+    {
+      "code": "663",
+      "name": "SOUTH WEST G>RO HILLS",
+      "state": "MEGHALAYA"
+    },
+    {
+      "code": "664",
+      "name": "ALIPUR DUAR",
+      "state": "WEST BENGAL"
+    },
+    {
+      "code": "665",
+      "name": "PALGHAR",
+      "state": "MAHARASHTRA"
+    },
+    {
+      "code": "666",
+      "name": "LONGDING",
+      "state": "ARUNACHAL PRADESH"
+    },
+    {
+      "code": "667",
+      "name": "AGAR MALWA",
+      "state": "MADHYA PRADESH"
+    },
+    {
+      "code": "670",
+      "name": "SOUTH EAST",
+      "state": "DELHI"
+    },
+    {
+      "code": "671",
+      "name": "SHAHADRA",
+      "state": "DELHI"
+    },
+    {
+      "code": "677",
+      "name": "KRA DAADI",
+      "state": "ARUNACHAL PRADESH"
+    },
+    {
+      "code": "678",
+      "name": "NAMSAI",
+      "state": "ARUNACHAL PRADESH"
+    },
+    {
+      "code": "679",
+      "name": "SIANG",
+      "state": "ARUNACHAL PRADESH"
+    },
+    {
+      "code": "701",
+      "name": "CHARKHI DADRI",
+      "state": "HARYANA"
+    },
+    {
+      "code": "702",
+      "name": "KALIMPONG",
+      "state": "WEST BENGAL"
+    },
+    {
+      "code": "703",
+      "name": "JHARGRAM",
+      "state": "WEST BENGAL"
+    },
+    {
+      "code": "704",
+      "name": "PASCHIM BARDDHAM>N",
+      "state": "WEST BENGAL"
+    },
+    {
+      "code": "705",
+      "name": "BISWANATH",
+      "state": "ASSAM"
+    },
+    {
+      "code": "706",
+      "name": "MAJULI",
+      "state": "ASSAM"
+    },
+    {
+      "code": "707",
+      "name": "SOUTH SALMARA MANCACHAR",
+      "state": "ASSAM"
+    },
+    {
+      "code": "708",
+      "name": "CHARAIDEO",
+      "state": "ASSAM"
+    },
+    {
+      "code": "709",
+      "name": "HOJAI",
+      "state": "ASSAM"
+    },
+    {
+      "code": "710",
+      "name": "WEST KARBI ANGLONG",
+      "state": "ASSAM"
+    },
+    {
+      "code": "711",
+      "name": "KAKCHING",
+      "state": "MANIPUR"
+    },
+    {
+      "code": "712",
+      "name": "KANGPOKPI",
+      "state": "MANIPUR"
+    },
+    {
+      "code": "713",
+      "name": "JIRIBAM",
+      "state": "MANIPUR"
+    },
+    {
+      "code": "714",
+      "name": "NONEI",
+      "state": "MANIPUR"
+    },
+    {
+      "code": "715",
+      "name": "PHERZAWL",
+      "state": "MANIPUR"
+    },
+    {
+      "code": "716",
+      "name": "TENGNOUPAL",
+      "state": "MANIPUR"
+    },
+    {
+      "code": "717",
+      "name": "KAMJONG",
+      "state": "MANIPUR"
+    },
+    {
+      "code": "718",
+      "name": "KAMLE",
+      "state": "ARUNACHAL PRADESH"
+    },
+    {
+      "code": "719",
+      "name": "LOWER SIANG",
+      "state": "ARUNACHAL PRADESH"
+    },
+    {
+      "code": "722",
+      "name": "NIVARI",
+      "state": "MADHYA PRADESH"
+    },
+    {
+      "code": "723",
+      "name": "PAKKE KESSANG",
+      "state": "ARUNACHAL PRADESH"
+    },
+    {
+      "code": "724",
+      "name": "LEPA RADA",
+      "state": "ARUNACHAL PRADESH"
+    },
+    {
+      "code": "725",
+      "name": "SHI YOMI",
+      "state": "ARUNACHAL PRADESH"
+    },
+    {
+      "code": "729",
+      "name": "KALLAKKURICHI",
+      "state": "TAMIL NADU"
+    },
+    {
+      "code": "730",
+      "name": "CHENGALPATTU",
+      "state": "TAMIL NADU"
+    },
+    {
+      "code": "731",
+      "name": "RANIPPETTAI",
+      "state": "TAMIL NADU"
+    },
+    {
+      "code": "732",
+      "name": "TIRUPPATTUR",
+      "state": "TAMIL NADU"
+    },
+    {
+      "code": "733",
+      "name": "TENKASI",
+      "state": "TAMIL NADU"
+    },
+    {
+      "code": "734",
+      "name": "GAURELA-PENDRA-MARWAHI",
+      "state": "CHHATTISGARH"
+    },
+    {
+      "code": "77",
+      "name": "CENTRAL",
+      "state": "DELHI"
+    },
+    {
+      "code": "78",
+      "name": "EAST",
+      "state": "DELHI"
+    },
+    {
+      "code": "79",
+      "name": "NEW DELHI",
+      "state": "DELHI"
+    },
+    {
+      "code": "80",
+      "name": "NORTH",
+      "state": "DELHI"
+    },
+    {
+      "code": "81",
+      "name": "NORTH EAST",
+      "state": "DELHI"
+    },
+    {
+      "code": "82",
+      "name": "NORTH WEST",
+      "state": "DELHI"
+    },
+    {
+      "code": "83",
+      "name": "SOUTH",
+      "state": "DELHI"
+    },
+    {
+      "code": "84",
+      "name": "SOUTH WEST",
+      "state": "DELHI"
+    },
+    {
+      "code": "85",
+      "name": "WEST",
+      "state": "DELHI"
+    },
+    {
+      "code": "9",
+      "name": "LEH",
+      "state": "LADAKH"
+    }
+  ],
+  "source_records_without_lgd": [
+    {
+      "name": "DISPUTED (RATLAM & MANDSAUR)",
+      "state": "MADHYA PRADESH",
+      "remarks": null
+    },
+    {
+      "name": "DISPUTED (ALIRAJPUR & DAHOD)",
+      "state": "DISPUTED (MADHYA PRADESH & GUJARAT)",
+      "remarks": null
+    },
+    {
+      "name": "DISPUTED (RATLAM & BANSWARA)",
+      "state": "DISPUTED (MADHYA PRADESH & RAJASTHN)",
+      "remarks": null
+    },
+    {
+      "name": "DISPUTED (SAHIBGANJ, MALDAH & KATIHAR)",
+      "state": "DISPUTED (WEST BENGAL , BIHAR & JHARKHAND)",
+      "remarks": null
+    },
+    {
+      "name": "DISPUTED (MANDSAUR & JHALAWAR)",
+      "state": "DISPUTED (MADHYA PRADESH & RAJASTHAN)",
+      "remarks": null
+    },
+    {
+      "name": "MIRPUR",
+      "state": "JAMMU AND KASHMIR",
+      "remarks": null
+    },
+    {
+      "name": "MUZAFFARABAD",
+      "state": "JAMMU AND KASHMIR",
+      "remarks": null
+    },
+    {
+      "name": "DISPUTED (NIMACH & CHITTAURGARH )",
+      "state": "DISPUTED (RAJATHAN & GUJARAT)",
+      "remarks": null
+    },
+    {
+      "name": "DISPUTED (BARAN & SHEOPUR",
+      "state": "DISPUTED (RAJATHAN & GUJARAT)",
+      "remarks": null
+    },
+    {
+      "name": "DISPUTED (SABAR KANTHA & UDAIPUR)",
+      "state": "DISPUTED (RAJATHAN & GUJARAT)",
+      "remarks": null
+    },
+    {
+      "name": "DISPUTED (SABAR KANTHA & SIROHI)",
+      "state": "DISPUTED (RAJATHAN & GUJARAT)",
+      "remarks": null
+    }
+  ]
+}

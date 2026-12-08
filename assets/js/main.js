@@ -8,7 +8,7 @@ async function init() {
         if (!window.maplibregl)
             throw new Error('The MapLibre library could not be loaded.');
         states = await loadStates();
-        map = new maplibregl.Map({ container: 'map', style: { version: 8, glyphs: 'https://demotiles.maplibre.org/font/{fontstack}/{range}.pbf', sources: {}, layers: [], light: { anchor: 'viewport', color: '#fff3db', intensity: .45, position: [1.5, 210, 40] } }, center: [80, 23], zoom: 3.5, pitch: 0, maxPitch: 55, minZoom: 1, maxZoom: 15, renderWorldCopies: false, maxBounds: [[32, -20], [130, 60]], interactive: true, dragPan: true, dragRotate: false, scrollZoom: true, doubleClickZoom: true, touchZoomRotate: true, keyboard: true, trackResize: false, attributionControl: false });
+        map = new maplibregl.Map({ container: 'map', style: { version: 8, glyphs: 'https://demotiles.maplibre.org/font/{fontstack}/{range}.pbf', sources: {}, layers: [], light: { anchor: 'viewport', color: '#fff3db', intensity: .45, position: [1.5, 210, 40] } }, center: [80, 23], zoom: 3.5, pitch: 0, maxPitch: 55, minZoom: 1, maxZoom: atlasPreviewActive ? 18 : 15, renderWorldCopies: false, maxBounds: [[32, -20], [130, 60]], interactive: true, dragPan: true, dragRotate: false, scrollZoom: true, doubleClickZoom: true, touchZoomRotate: true, keyboard: true, trackResize: false, attributionControl: false });
         lastMapWidth = map.getContainer().clientWidth;
         lastMapHeight = map.getContainer().clientHeight;
         $('map-attribution').open = false;
