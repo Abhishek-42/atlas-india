@@ -21,12 +21,14 @@ function getDistricts(feature) {
 }
 async function fetchDistricts(feature) {
     const name = feature.properties.name, k = key(name);
+    try { const local = await boundaryTier('districts/'+slug(name),1,name); const result={data:local.data,source:'Vardhan Maps'}; districtCache.set(k,result); return result; } catch(e) { console.warn('Local districts unavailable',e); }
     if (districtCache.has(k))
         return districtCache.get(k);
     for (const url of DATA_MODULES) {
         try {
             const mod = await withDeadline(import(url));
-            const data = normalize(await withDeadline(mod.loadDistricts(name)));
+            const raw = await withDeadline(mod.loadDistricts(name));
+            const data = normalize(Array.isArray(raw) ? collection(raw) : raw);
             if (!data.features.length)
                 throw new Error('Empty district layer');
             const result = { data, source: 'Vardhan Maps' };
@@ -111,6 +113,7 @@ function normalize(collection) {
         }) };
 }
 async function loadStates() {
+    try { const local = await boundaryTier('states', 1); sourceName = 'Vardhan Maps / OpenStreetMap contributors (ODbL)'; return local.data; } catch(e) { console.warn('Local states unavailable', e); }
     for (const url of DATA_MODULES) {
         try {
             const mod = await withDeadline(import(url));

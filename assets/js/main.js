@@ -22,6 +22,7 @@ async function init() {
                 initialDataPending = false;
                 syncLayers();
                 bindMapEvents();
+                map.on('zoomend', scheduleBoundaryLOD);
                 updateNationalLimits();
                 if (new URLSearchParams(location.search).get('view') === 'explore') setMode('explore');
                 else national();

@@ -22,6 +22,7 @@ async function chooseState(feature) {
     selectedDistrict = null;
     selectedPlace = null;
     districts = EMPTY;
+    lodDistrictLevel = 1;
     districtError = '';
     districtSource = '';
     districtsPending = true;
@@ -32,6 +33,7 @@ async function chooseState(feature) {
     syncLayers();
     updateUI();
     fit([feature]);
+    scheduleBoundaryLOD();
     status();
     if (mode === 'explore') {
         cityController = new AbortController();
@@ -50,6 +52,7 @@ async function chooseState(feature) {
         districtsPending = false;
         districts = data;
         districtSource = source;
+        scheduleBoundaryLOD();
         syncLayers();
         updateUI();
         status();
@@ -95,6 +98,7 @@ function national() {
     syncLayers();
     updateUI();
     fit(states.features, true);
+    scheduleBoundaryLOD();
     updateAttribution();
     $('map-status').textContent = `${states.features.length} regions loaded · ${mode === 'explore' ? 'Select a state to explore' : 'Select a region to explore'}`;
 }

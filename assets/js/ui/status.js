@@ -21,10 +21,10 @@ function status() {
         return;
     }
     if (selectedDistrict && mode === 'explore') {
-        $('map-status').textContent = 'Isolated district · ' + visiblePlaces().length + ' mapped cities & towns';
+        $('map-status').textContent = 'Isolated district · ' + visiblePlaces().length + ' mapped cities & towns' + lodLabel();
         return;
     }
     const d = districts.features.length ? `${districts.features.length} districts` : districtError || 'Loading districts…';
     const c = mode === 'explore' ? (places.features.length ? `${places.features.length} cities & towns` : placeError || 'Loading places…') : '';
-    $('map-status').textContent = [d, c].filter(Boolean).join(' · ');
+    $('map-status').textContent = [d, c].filter(Boolean).join(' · ') + lodLabel();
 }
