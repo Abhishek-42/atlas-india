@@ -1,0 +1,36 @@
+{
+  "source": "Vardhan-Systems/vardhan-maps",
+  "sourceCommit": "37c987d00ec536643a894270357e2185097aa48e",
+  "license": "ODbL-1.0",
+  "sourceGenerated": "2026-09-08",
+  "note": "Community data; level 4 is upstream high (0.003 degree simplification), not survey grade. Existing source topology not certified.",
+  "datasets": [
+    {
+      "name": "states",
+      "features": 36,
+      "vertices": {
+        "1": 10240,
+        "2": 17378,
+        "3": 33143,
+        "4": 46817
+      },
+      "agra": {}
+    },
+    {
+      "name": "districts/uttar-pradesh",
+      "features": 75,
+      "vertices": {
+        "1": 5541,
+        "2": 7972,
+        "3": 14074,
+        "4": 19006
+      },
+      "agra": {
+        "1": 91,
+        "2": 166,
+        "3": 323,
+        "4": 429
+      }
+    }
+  ]
+}
