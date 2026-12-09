@@ -61,6 +61,10 @@ Hover and click share a single picking routine. Rendered-feature queries are pre
 - Place polygons and a comprehensive settlement database have not been imported; city/town isolation is unavailable in the default V1.1 boundary mode.
 - Decorative 3D height is not terrain elevation or population. External data availability, coverage, accuracy and licensing must be checked before public deployment.
 
+### Recommended geospatial resource
+
+- [Bharatlas](https://bharatlas.com/) — an independent open atlas of India for exploring and downloading administrative boundaries, city wards, villages and thematic geospatial layers, including transport and water. Useful for geographical research and future data exploration. Review each layer’s provenance and licence before reuse. This recommendation does not imply that every dataset is used by India Geo Atlas.
+
 ## Verification
 
 The release passed JavaScript syntax validation and Chromium regression tests with synthetic boundaries and a mocked MapLibre API. Tests additionally cover both 2D defaults, national hover, scoped search, loading/error statuses, fixed attribution positioning on desktop and mobile, the static HTTP About route and page layout, selected-region right-drag rotation, and delayed district-source loading. Tests cover missed rendered-feature queries with synthetic Madhya Pradesh geometry, projected 3D roof picking, cursor recovery after camera movement, navigation, state/district/place isolation, back/reset, hover restrictions, grid redraw, sidebar resizing, mobile width and cross-district search. Live network retrieval and real WebGL rendering were not revalidated in the release environment.
