@@ -69,7 +69,7 @@ function searchRegions() {
     }
     if (!matches.length) {
         if (searchScope === 'state') searchMessage('No matching state or territory.');
-        else searchMessage('No match in available records. Other regions may not be loaded yet. Select a state in Explore to load its districts and cities.');
+        else searchMessage('No match in available records. Other regions may not be loaded yet. Select a state in Explore to load districts, then select a district to load its cities and towns.');
     }
 }
 function closeSearch() { clearTimeout(searchTimer); $('search-panel').hidden = true; $('results').hidden = true; $('search').setAttribute('aria-expanded', 'false'); }

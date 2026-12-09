@@ -17,6 +17,7 @@ async function init() {
                 addRegionLayer('states', states, sourceName);
                 addRegionLayer('districts', EMPTY, sourceName);
                 addPlacesLayer();
+                if (atlasPreviewActive) addRegionLayer('urban', EMPTY, 'SBM Urban / WB AMRUT municipal preview');
                 map.addLayer({ id: 'roof-camera', type: 'custom', renderingMode: '2d', render(_gl, matrix) { roofMatrix = matrix; } });
                 ready = true;
                 initialDataPending = false;

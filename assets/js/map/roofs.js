@@ -87,6 +87,7 @@ function drawRoofs() {
     ctx.lineCap = 'round';
     ctx.strokeStyle = '#101416';
     for (const [source, features] of Object.entries(regions)) {
+        if (source === 'districts' && regions.urban?.length) continue;
         ctx.lineWidth = source === 'states' ? 1.25 : .85;
         for (const feature of features) {
             if (roofVisible(feature, view))

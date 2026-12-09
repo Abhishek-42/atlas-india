@@ -61,6 +61,11 @@ function bindMapEvents() {
         const feature = hit(e.point);
         if (!feature)
             return;
+        if (feature.source === 'urban') {
+            const original = urbanData.features.find(f => f.id === feature.id);
+            if (original) chooseUrban(original);
+            return;
+        }
         if (feature.source === 'places') {
             const original = places.features.find(f => f.id === feature.id);
             if (original)

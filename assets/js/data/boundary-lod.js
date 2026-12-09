@@ -279,7 +279,7 @@ showSources = function() {
     if (!atlasPreviewActive) return atlasOriginal.showSources();
     $('drawer-title').textContent='Boundary sources';
     const p=document.createElement('p');
-    p.textContent='Survey of India-derived July 2024 mirror (1:1,000,000 source scale). LOD 1–5 use a nationwide shared-edge coverage with matching state and district outlines. Unclassified source gaps, current district reconciliation remain incomplete. LOD 6 preserves the original source geometry and is isolated to the selected Explore district. No verified settlement polygons imported.';
+    p.textContent='Survey of India-derived July 2024 mirror (1:1,000,000 source scale). LOD 1–5 use a nationwide shared-edge coverage with matching state and district outlines. Unclassified source gaps, current district reconciliation remain incomplete. LOD 6 preserves the original source geometry and is isolated to the selected Explore district. Municipal preview coverage and source accuracy require review.';
     const a=document.createElement('a');
     a.href='https://github.com/surajreddyr/India-State-District-Administrative-Boundaries-Shapefiles';
     a.target='_blank';a.rel='noopener noreferrer';a.textContent='Mirror source';
