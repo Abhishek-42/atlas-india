@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "region_id": "state-35",
+  "record": "regions/state-35.json",
+  "districts": {
+    "602": {
+      "region_id": "district-35-602",
+      "record": "regions/district-35-602.json",
+      "municipalities": []
+    },
+    "603": {
+      "region_id": "district-35-603",
+      "record": "regions/district-35-603.json",
+      "municipalities": []
+    },
+    "632": {
+      "region_id": "district-35-632",
+      "record": "regions/district-35-632.json",
+      "municipalities": []
+    }
+  }
+}

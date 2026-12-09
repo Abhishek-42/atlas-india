@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "region_id": "state-16",
+  "record": "regions/state-16.json",
+  "districts": {
+    "269": {
+      "region_id": "district-16-269",
+      "record": "regions/district-16-269.json",
+      "municipalities": []
+    },
+    "270": {
+      "region_id": "district-16-270",
+      "record": "regions/district-16-270.json",
+      "municipalities": []
+    },
+    "271": {
+      "region_id": "district-16-271",
+      "record": "regions/district-16-271.json",
+      "municipalities": []
+    },
+    "272": {
+      "region_id": "district-16-272",
+      "record": "regions/district-16-272.json",
+      "municipalities": []
+    },
+    "652": {
+      "region_id": "district-16-652",
+      "record": "regions/district-16-652.json",
+      "municipalities": []
+    },
+    "653": {
+      "region_id": "district-16-653",
+      "record": "regions/district-16-653.json",
+      "municipalities": []
+    },
+    "654": {
+      "region_id": "district-16-654",
+      "record": "regions/district-16-654.json",
+      "municipalities": []
+    },
+    "655": {
+      "region_id": "district-16-655",
+      "record": "regions/district-16-655.json",
+      "municipalities": []
+    }
+  }
+}

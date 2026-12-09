@@ -7,7 +7,7 @@
     "female": 693833000,
     "year": 2026,
     "reference_date": "2026-03-01",
-    "source": "MoHFW population projections \u00b7 NHP 2023, table 1.1.2(d)",
+    "source": "MoHFW population projections · NHP 2023, table 1.1.2(d)",
     "url": "https://cbhidghs.mohfw.gov.in/sites/default/files/2024-09/Final-Central-Bureau-of-Health-Intelligene-July-2024.pdf#page=38",
     "method": "Government projection, rounded to thousands",
     "precision_people": 1000,
@@ -25,5 +25,29 @@
         "total": 1522288000
       }
     ]
-  }
+  },
+  "metrics": [
+    {
+      "id": "real_gdp_growth_q2",
+      "label": "Real GDP growth · Q2 FY 2026-27",
+      "value": 7.9,
+      "unit": "%",
+      "year": 2026,
+      "source": "MoSPI / PIB, Q2 GDP release",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343758&lang=1&reg=1",
+      "method": "Year-on-year quarterly estimate; 2022-23 base",
+      "period": "2026-07 to 2026-09"
+    },
+    {
+      "id": "nominal_gdp_q2",
+      "label": "Nominal GDP · Q2 FY 2026-27",
+      "value": 89.84,
+      "unit": "₹ lakh crore",
+      "year": 2026,
+      "source": "MoSPI / PIB, Q2 GDP release",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3",
+      "method": "Quarterly GDP at current prices; rounded as published",
+      "period": "2026-07 to 2026-09"
+    }
+  ]
 }

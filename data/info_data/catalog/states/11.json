@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "region_id": "state-11",
+  "record": "regions/state-11.json",
+  "districts": {
+    "225": {
+      "region_id": "district-11-225",
+      "record": "regions/district-11-225.json",
+      "municipalities": [
+        "city-251652768012465",
+        "city-278801667952973",
+        "city-137722605729795"
+      ]
+    },
+    "226": {
+      "region_id": "district-11-226",
+      "record": "regions/district-11-226.json",
+      "municipalities": [
+        "city-88747600119774"
+      ]
+    },
+    "227": {
+      "region_id": "district-11-227",
+      "record": "regions/district-11-227.json",
+      "municipalities": [
+        "city-67495110822092",
+        "city-278801667952973",
+        "city-137722605729795"
+      ]
+    },
+    "228": {
+      "region_id": "district-11-228",
+      "record": "regions/district-11-228.json",
+      "municipalities": [
+        "city-67878171529577"
+      ]
+    }
+  }
+}

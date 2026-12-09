@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "region_id": "state-30",
+  "record": "regions/state-30.json",
+  "districts": {
+    "551": {
+      "region_id": "district-30-551",
+      "record": "regions/district-30-551.json",
+      "municipalities": [
+        "city-162293817478602",
+        "city-278233571635411",
+        "city-137377275226200",
+        "city-269337014214476",
+        "city-6897900462652",
+        "city-258046870472319"
+      ]
+    },
+    "552": {
+      "region_id": "district-30-552",
+      "record": "regions/district-30-552.json",
+      "municipalities": [
+        "city-150017086986490",
+        "city-249423107700738",
+        "city-2892134135519",
+        "city-174858139568160",
+        "city-77938957126930",
+        "city-89073009033595"
+      ]
+    }
+  }
+}

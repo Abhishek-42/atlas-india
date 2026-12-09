@@ -7,7 +7,7 @@
     "female": 1719000,
     "year": 2026,
     "reference_date": "2026-03-01",
-    "source": "MoHFW population projections \u00b7 NHP 2023, table 1.1.2(d)",
+    "source": "MoHFW population projections · NHP 2023, table 1.1.2(d)",
     "url": "https://cbhidghs.mohfw.gov.in/sites/default/files/2024-09/Final-Central-Bureau-of-Health-Intelligene-July-2024.pdf#page=38",
     "method": "Government projection, rounded to thousands",
     "precision_people": 1000
@@ -15,13 +15,35 @@
   "metrics": [
     {
       "id": "literacy_rate",
-      "label": "Literacy \u00b7 age 7+",
+      "label": "Literacy · age 7+",
       "value": 93.0,
       "unit": "%",
       "year": 2025,
       "source": "MoSPI PLFS 2025, Table 7",
       "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1780040415321_0624fb13-fb47-40bc-b470-7c7e9635c3ef_PLFS_2025_F_REV_29052026.pdf#page=87",
       "method": "Survey estimate, rural + urban, persons aged 7 and above"
+    },
+    {
+      "id": "nsdp_nominal",
+      "label": "Net state domestic product · FY 2024-25",
+      "value": 53821,
+      "unit": "₹ crore",
+      "year": 2025,
+      "source": "Economic Survey 2025-26 (State DES)",
+      "url": "https://www.indiabudget.gov.in/economicsurvey/doc/stat/tab1.10a.pdf",
+      "method": "Current prices; 2011-12 series; data as of 2025-08-01",
+      "period": "FY 2024-25"
+    },
+    {
+      "id": "nsdp_per_capita",
+      "label": "Per capita net state domestic product · FY 2024-25",
+      "value": 157141,
+      "unit": "₹",
+      "year": 2025,
+      "source": "Economic Survey 2025-26 (State DES)",
+      "url": "https://www.indiabudget.gov.in/economicsurvey/doc/stat/tab1.11a.pdf",
+      "method": "Current prices; 2011-12 series; data as of 2025-08-01",
+      "period": "FY 2024-25"
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "region_id": "state-31",
+  "record": "regions/state-31.json",
+  "districts": {
+    "553": {
+      "region_id": "district-31-553",
+      "record": "regions/district-31-553.json",
+      "municipalities": []
+    }
+  }
+}

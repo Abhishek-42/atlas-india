@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "region_id": "IN",
+  "record": "regions/IN.json",
+  "states": [
+    {
+      "region_id": "state-1",
+      "catalog": "states/1.json"
+    },
+    {
+      "region_id": "state-2",
+      "catalog": "states/2.json"
+    },
+    {
+      "region_id": "state-3",
+      "catalog": "states/3.json"
+    },
+    {
+      "region_id": "state-4",
+      "catalog": "states/4.json"
+    },
+    {
+      "region_id": "state-5",
+      "catalog": "states/5.json"
+    },
+    {
+      "region_id": "state-6",
+      "catalog": "states/6.json"
+    },
+    {
+      "region_id": "state-7",
+      "catalog": "states/7.json"
+    },
+    {
+      "region_id": "state-8",
+      "catalog": "states/8.json"
+    },
+    {
+      "region_id": "state-9",
+      "catalog": "states/9.json"
+    },
+    {
+      "region_id": "state-10",
+      "catalog": "states/10.json"
+    },
+    {
+      "region_id": "state-11",
+      "catalog": "states/11.json"
+    },
+    {
+      "region_id": "state-12",
+      "catalog": "states/12.json"
+    },
+    {
+      "region_id": "state-13",
+      "catalog": "states/13.json"
+    },
+    {
+      "region_id": "state-14",
+      "catalog": "states/14.json"
+    },
+    {
+      "region_id": "state-15",
+      "catalog": "states/15.json"
+    },
+    {
+      "region_id": "state-16",
+      "catalog": "states/16.json"
+    },
+    {
+      "region_id": "state-17",
+      "catalog": "states/17.json"
+    },
+    {
+      "region_id": "state-18",
+      "catalog": "states/18.json"
+    },
+    {
+      "region_id": "state-19",
+      "catalog": "states/19.json"
+    },
+    {
+      "region_id": "state-20",
+      "catalog": "states/20.json"
+    },
+    {
+      "region_id": "state-21",
+      "catalog": "states/21.json"
+    },
+    {
+      "region_id": "state-22",
+      "catalog": "states/22.json"
+    },
+    {
+      "region_id": "state-23",
+      "catalog": "states/23.json"
+    },
+    {
+      "region_id": "state-24",
+      "catalog": "states/24.json"
+    },
+    {
+      "region_id": "state-27",
+      "catalog": "states/27.json"
+    },
+    {
+      "region_id": "state-28",
+      "catalog": "states/28.json"
+    },
+    {
+      "region_id": "state-29",
+      "catalog": "states/29.json"
+    },
+    {
+      "region_id": "state-30",
+      "catalog": "states/30.json"
+    },
+    {
+      "region_id": "state-31",
+      "catalog": "states/31.json"
+    },
+    {
+      "region_id": "state-32",
+      "catalog": "states/32.json"
+    },
+    {
+      "region_id": "state-33",
+      "catalog": "states/33.json"
+    },
+    {
+      "region_id": "state-34",
+      "catalog": "states/34.json"
+    },
+    {
+      "region_id": "state-35",
+      "catalog": "states/35.json"
+    },
+    {
+      "region_id": "state-36",
+      "catalog": "states/36.json"
+    },
+    {
+      "region_id": "state-37",
+      "catalog": "states/37.json"
+    },
+    {
+      "region_id": "state-38",
+      "catalog": "states/38.json"
+    }
+  ],
+  "counts": {
+    "states": 36,
+    "district_boundary_ids": 734,
+    "municipalities": 3343
+  },
+  "record_template": "regions/{region_id}.json",
+  "note": "Catalog lists boundary IDs, including non-district records present in manifest; record availability indexed separately. Cross-district municipalities share canonical record."
+}

@@ -1,0 +1,3 @@
+region_id,metric_id,label,value,unit,year,source,url,method
+IN,real_gdp_growth_q2,Real GDP growth · Q2 FY 2026-27,7.9,%,2026,"MoSPI / PIB, Q2 GDP release",https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343758&lang=1&reg=1,Year-on-year quarterly estimate; 2022-23 base
+IN,nominal_gdp_q2,Nominal GDP · Q2 FY 2026-27,89.84,₹ lakh crore,2026,"MoSPI / PIB, Q2 GDP release",https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3,Quarterly GDP at current prices; rounded as published

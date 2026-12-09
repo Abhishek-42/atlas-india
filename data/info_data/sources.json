@@ -25,5 +25,19 @@
     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1780040415321_0624fb13-fb47-40bc-b470-7c7e9635c3ef_PLFS_2025_F_REV_29052026.pdf#page=87",
     "year": 2025,
     "note": "Survey estimates for people aged 7+; 28 states and Delhi transcribed from official indexed table. Other UT and national rows not imported; screenshot unavailable."
+  },
+  "economy": {
+    "source": "Economic Survey 2025-26 Statistical Appendix, Tables 1.10A and 1.11A",
+    "urls": [
+      "https://www.indiabudget.gov.in/economicsurvey/doc/stat/tab1.10a.pdf",
+      "https://www.indiabudget.gov.in/economicsurvey/doc/stat/tab1.11a.pdf"
+    ],
+    "reference_date": "2025-08-01",
+    "note": "Net (not gross) state domestic product and per capita NSDP at current prices. Most recent non-missing fiscal year in this source. No values for Lakshadweep or combined UT 38. Newer RBI handbook identified, not retrieved."
+  },
+  "national_economy": {
+    "source": "MoSPI Q2 FY 2026-27 release",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343758&lang=1&reg=1",
+    "period": "2026-07 to 2026-09"
   }
 }

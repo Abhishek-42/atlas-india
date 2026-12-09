@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "region_id": "state-4",
+  "record": "regions/state-4.json",
+  "districts": {
+    "44": {
+      "region_id": "district-4-44",
+      "record": "regions/district-4-44.json",
+      "municipalities": [
+        "city-92368672707518",
+        "city-98925676672632"
+      ]
+    }
+  }
+}

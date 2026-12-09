@@ -7,9 +7,33 @@
     "female": 586000,
     "year": 2026,
     "reference_date": "2026-03-01",
-    "source": "MoHFW population projections \u00b7 NHP 2023, table 1.1.2(d)",
+    "source": "MoHFW population projections · NHP 2023, table 1.1.2(d)",
     "url": "https://cbhidghs.mohfw.gov.in/sites/default/files/2024-09/Final-Central-Bureau-of-Health-Intelligene-July-2024.pdf#page=38",
     "method": "Government projection, rounded to thousands",
     "precision_people": 1000
-  }
+  },
+  "metrics": [
+    {
+      "id": "nsdp_nominal",
+      "label": "Net state domestic product · FY 2023-24",
+      "value": 56138,
+      "unit": "₹ crore",
+      "year": 2024,
+      "source": "Economic Survey 2025-26 (State DES)",
+      "url": "https://www.indiabudget.gov.in/economicsurvey/doc/stat/tab1.10a.pdf",
+      "method": "Current prices; 2011-12 series; data as of 2025-08-01",
+      "period": "FY 2023-24"
+    },
+    {
+      "id": "nsdp_per_capita",
+      "label": "Per capita net state domestic product · FY 2023-24",
+      "value": 453457,
+      "unit": "₹",
+      "year": 2024,
+      "source": "Economic Survey 2025-26 (State DES)",
+      "url": "https://www.indiabudget.gov.in/economicsurvey/doc/stat/tab1.11a.pdf",
+      "method": "Current prices; 2011-12 series; data as of 2025-08-01",
+      "period": "FY 2023-24"
+    }
+  ]
 }

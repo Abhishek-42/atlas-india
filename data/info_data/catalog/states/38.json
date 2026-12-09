@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "region_id": "state-38",
+  "record": "regions/state-38.json",
+  "districts": {
+    "463": {
+      "region_id": "district-38-463",
+      "record": "regions/district-38-463.json",
+      "municipalities": []
+    },
+    "464": {
+      "region_id": "district-38-464",
+      "record": "regions/district-38-464.json",
+      "municipalities": []
+    },
+    "465": {
+      "region_id": "district-38-465",
+      "record": "regions/district-38-465.json",
+      "municipalities": []
+    }
+  }
+}

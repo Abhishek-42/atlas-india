@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "region_id": "state-32",
+  "record": "regions/state-32.json",
+  "districts": {
+    "554": {
+      "region_id": "district-32-554",
+      "record": "regions/district-32-554.json",
+      "municipalities": [
+        "city-178471350110303",
+        "city-236639425195609",
+        "city-186640774379608",
+        "city-131916463621221",
+        "city-35397992910648"
+      ]
+    },
+    "555": {
+      "region_id": "district-32-555",
+      "record": "regions/district-32-555.json",
+      "municipalities": [
+        "city-167749322850205",
+        "city-128130513923889",
+        "city-88290943932355",
+        "city-227515480570345",
+        "city-166088995454140",
+        "city-110706417701965",
+        "city-264215354348363",
+        "city-112433130864482",
+        "city-118538086687588",
+        "city-226285522471169",
+        "city-224949198619107"
+      ]
+    },
+    "556": {
+      "region_id": "district-32-556",
+      "record": "regions/district-32-556.json",
+      "municipalities": [
+        "city-156307489523256"
+      ]
+    },
+    "557": {
+      "region_id": "district-32-557",
+      "record": "regions/district-32-557.json",
+      "municipalities": [
+        "city-209502639874354",
+        "city-135535770973885",
+        "city-129037193189365",
+        "city-788131306591",
+        "city-222104916474286",
+        "city-153698257331277"
+      ]
+    },
+    "558": {
+      "region_id": "district-32-558",
+      "record": "regions/district-32-558.json",
+      "municipalities": [
+        "city-133094655859463"
+      ]
+    },
+    "559": {
+      "region_id": "district-32-559",
+      "record": "regions/district-32-559.json",
+      "municipalities": [
+        "city-94244650741379",
+        "city-148575888103384",
+        "city-54575567264970",
+        "city-200586204309288"
+      ]
+    },
+    "560": {
+      "region_id": "district-32-560",
+      "record": "regions/district-32-560.json",
+      "municipalities": [
+        "city-133961458880998",
+        "city-89519807141495",
+        "city-211941670360359",
+        "city-17132981604217",
+        "city-14934533851866"
+      ]
+    },
+    "561": {
+      "region_id": "district-32-561",
+      "record": "regions/district-32-561.json",
+      "municipalities": [
+        "city-84574432702357",
+        "city-46011700193283",
+        "city-47802999484472",
+        "city-2264662357071"
+      ]
+    },
+    "562": {
+      "region_id": "district-32-562",
+      "record": "regions/district-32-562.json",
+      "municipalities": [
+        "city-21850008634843",
+        "city-176961403741253",
+        "city-112879398968287",
+        "city-204035664034935",
+        "city-106504724637362",
+        "city-52524589249946",
+        "city-178927117369205",
+        "city-132775445950815",
+        "city-154092719245949",
+        "city-10168224910258"
+      ]
+    },
+    "563": {
+      "region_id": "district-32-563",
+      "record": "regions/district-32-563.json",
+      "municipalities": [
+        "city-245880333065891",
+        "city-67118282758887",
+        "city-228779784902458",
+        "city-210056653540163",
+        "city-13834145181605",
+        "city-124448604481528"
+      ]
+    },
+    "564": {
+      "region_id": "district-32-564",
+      "record": "regions/district-32-564.json",
+      "municipalities": [
+        "city-106846009080844",
+        "city-88260384423695"
+      ]
+    },
+    "565": {
+      "region_id": "district-32-565",
+      "record": "regions/district-32-565.json",
+      "municipalities": [
+        "city-53087146129370",
+        "city-48184458221962",
+        "city-162933938877756",
+        "city-103003239746493",
+        "city-70126989987259"
+      ]
+    },
+    "566": {
+      "region_id": "district-32-566",
+      "record": "regions/district-32-566.json",
+      "municipalities": [
+        "city-221814946807691",
+        "city-86455730430312",
+        "city-178539825053690",
+        "city-151177153364702",
+        "city-71616375716565",
+        "city-98361800262710"
+      ]
+    },
+    "567": {
+      "region_id": "district-32-567",
+      "record": "regions/district-32-567.json",
+      "municipalities": [
+        "city-176110437182939",
+        "city-5760296653720"
+      ]
+    }
+  }
+}

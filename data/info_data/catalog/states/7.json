@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "region_id": "state-7",
+  "record": "regions/state-7.json",
+  "districts": {
+    "77": {
+      "region_id": "district-7-77",
+      "record": "regions/district-7-77.json",
+      "municipalities": [
+        "city-112154333979849",
+        "city-216795404405989"
+      ]
+    },
+    "78": {
+      "region_id": "district-7-78",
+      "record": "regions/district-7-78.json",
+      "municipalities": [
+        "city-112154333979849"
+      ]
+    },
+    "79": {
+      "region_id": "district-7-79",
+      "record": "regions/district-7-79.json",
+      "municipalities": [
+        "city-112154333979849",
+        "city-89939225431106",
+        "city-190098138202028"
+      ]
+    },
+    "80": {
+      "region_id": "district-7-80",
+      "record": "regions/district-7-80.json",
+      "municipalities": [
+        "city-112154333979849",
+        "city-216795404405989"
+      ]
+    },
+    "81": {
+      "region_id": "district-7-81",
+      "record": "regions/district-7-81.json",
+      "municipalities": [
+        "city-112154333979849"
+      ]
+    },
+    "82": {
+      "region_id": "district-7-82",
+      "record": "regions/district-7-82.json",
+      "municipalities": [
+        "city-112154333979849"
+      ]
+    },
+    "83": {
+      "region_id": "district-7-83",
+      "record": "regions/district-7-83.json",
+      "municipalities": [
+        "city-112154333979849"
+      ]
+    },
+    "84": {
+      "region_id": "district-7-84",
+      "record": "regions/district-7-84.json",
+      "municipalities": [
+        "city-112154333979849",
+        "city-190098138202028"
+      ]
+    },
+    "85": {
+      "region_id": "district-7-85",
+      "record": "regions/district-7-85.json",
+      "municipalities": [
+        "city-112154333979849"
+      ]
+    },
+    "670": {
+      "region_id": "district-7-670",
+      "record": "regions/district-7-670.json",
+      "municipalities": [
+        "city-112154333979849",
+        "city-89939225431106"
+      ]
+    },
+    "671": {
+      "region_id": "district-7-671",
+      "record": "regions/district-7-671.json",
+      "municipalities": [
+        "city-112154333979849"
+      ]
+    }
+  }
+}

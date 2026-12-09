@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "region_id": "state-14",
+  "record": "regions/state-14.json",
+  "districts": {
+    "252": {
+      "region_id": "district-14-252",
+      "record": "regions/district-14-252.json",
+      "municipalities": []
+    },
+    "253": {
+      "region_id": "district-14-253",
+      "record": "regions/district-14-253.json",
+      "municipalities": []
+    },
+    "254": {
+      "region_id": "district-14-254",
+      "record": "regions/district-14-254.json",
+      "municipalities": []
+    },
+    "255": {
+      "region_id": "district-14-255",
+      "record": "regions/district-14-255.json",
+      "municipalities": []
+    },
+    "256": {
+      "region_id": "district-14-256",
+      "record": "regions/district-14-256.json",
+      "municipalities": []
+    },
+    "257": {
+      "region_id": "district-14-257",
+      "record": "regions/district-14-257.json",
+      "municipalities": []
+    },
+    "258": {
+      "region_id": "district-14-258",
+      "record": "regions/district-14-258.json",
+      "municipalities": []
+    },
+    "259": {
+      "region_id": "district-14-259",
+      "record": "regions/district-14-259.json",
+      "municipalities": []
+    },
+    "260": {
+      "region_id": "district-14-260",
+      "record": "regions/district-14-260.json",
+      "municipalities": []
+    },
+    "711": {
+      "region_id": "district-14-711",
+      "record": "regions/district-14-711.json",
+      "municipalities": []
+    },
+    "712": {
+      "region_id": "district-14-712",
+      "record": "regions/district-14-712.json",
+      "municipalities": []
+    },
+    "713": {
+      "region_id": "district-14-713",
+      "record": "regions/district-14-713.json",
+      "municipalities": []
+    },
+    "714": {
+      "region_id": "district-14-714",
+      "record": "regions/district-14-714.json",
+      "municipalities": []
+    },
+    "715": {
+      "region_id": "district-14-715",
+      "record": "regions/district-14-715.json",
+      "municipalities": []
+    },
+    "716": {
+      "region_id": "district-14-716",
+      "record": "regions/district-14-716.json",
+      "municipalities": []
+    },
+    "717": {
+      "region_id": "district-14-717",
+      "record": "regions/district-14-717.json",
+      "municipalities": []
+    }
+  }
+}

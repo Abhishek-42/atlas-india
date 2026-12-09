@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "region_id": "state-37",
+  "record": "regions/state-37.json",
+  "districts": {
+    "6": {
+      "region_id": "district-37-6",
+      "record": "regions/district-37-6.json",
+      "municipalities": []
+    },
+    "9": {
+      "region_id": "district-37-9",
+      "record": "regions/district-37-9.json",
+      "municipalities": [
+        "city-994489320094"
+      ]
+    }
+  }
+}
