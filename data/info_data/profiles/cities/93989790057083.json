@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "city-93989790057083",
+  "name": "Agra",
+  "place": {
+    "description": "A city on the Yamuna whose built heritage reflects the Mughal period and subsequent urban development.",
+    "known_for": "Taj Mahal, Agra Fort, marble inlay, leather goods and petha.",
+    "contribution": "Monument tourism and craft production support jobs and India's heritage economy.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/agra"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Taj Mahal, Agra Fort, marble inlay, leather goods and petha.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/agra"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Guiding, hospitality, workshops, local markets and services contribute to urban life.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/agra"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Monument tourism and craft production support jobs and India's heritage economy.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://agra.nic.in/"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/agra"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://agra.nic.in/"
+    }
+  ]
+}

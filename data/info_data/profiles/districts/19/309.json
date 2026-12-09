@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "district-19-309",
+  "name": "Darjeeling",
+  "place": {
+    "description": "A district of the Himalayan foothills with tea landscapes and hill settlements.",
+    "known_for": "Tea gardens, the Darjeeling Himalayan Railway, mountain views and Nepali-speaking and other cultural traditions.",
+    "contribution": "Tea production and mountain tourism are major regional contributions.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://darjeeling.gov.in/"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Tea gardens, the Darjeeling Himalayan Railway, mountain views and Nepali-speaking and other cultural traditions.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://darjeeling.gov.in/"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Tea estate work, tourism, trade, horticulture and services support varied livelihoods.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://darjeeling.gov.in/"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Tea production and mountain tourism are major regional contributions.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://darjeeling.gov.in/"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://darjeeling.gov.in/"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://darjeeling.gov.in/"
+    }
+  ]
+}

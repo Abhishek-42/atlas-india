@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "district-9-118",
+  "name": "Agra",
+  "place": {
+    "description": "A district of the Yamuna plains whose principal city is internationally associated with Mughal architecture.",
+    "known_for": "Taj Mahal, Agra Fort, Fatehpur Sikri, marble inlay, leather crafts and petha.",
+    "contribution": "Heritage tourism and traditional craftsmanship support employment and India's cultural reputation.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://agra.nic.in/about-district/"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Taj Mahal, Agra Fort, Fatehpur Sikri, marble inlay, leather crafts and petha.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://agra.nic.in/about-district/"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Tourism, workshops, markets, agricultural villages and service employment form part of everyday life.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://agra.nic.in/about-district/"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Heritage tourism and traditional craftsmanship support employment and India's cultural reputation.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://agra.nic.in/"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://agra.nic.in/about-district/"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://agra.nic.in/"
+    }
+  ]
+}

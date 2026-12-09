@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "city-124118894230559",
+  "name": "Bengaluru (mapped BBMP boundary)",
+  "place": {
+    "description": "A major southern Indian metropolitan centre whose Atlas municipal polygon represents the source's BBMP boundary.",
+    "known_for": "Parks, Kannada theatre and literature, diverse food traditions and technology communities.",
+    "contribution": "Software development, biotechnology, engineering and aerospace are significant economic activities.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://www.incredibleindia.gov.in/en/people-and-culture"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Parks, Kannada theatre and literature, diverse food traditions and technology communities.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/people-and-culture"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Office work, retail, education, manufacturing and commuting shape daily urban life; conditions vary by neighbourhood.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/people-and-culture"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Software development, biotechnology, engineering and aerospace are significant economic activities.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://investkarnataka.co.in/our-districts/bengaluru-urban/"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.incredibleindia.gov.in/en/people-and-culture"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://investkarnataka.co.in/our-districts/bengaluru-urban/"
+    }
+  ]
+}

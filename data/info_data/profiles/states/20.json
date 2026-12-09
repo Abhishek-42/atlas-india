@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "state-20",
+  "name": "Jharkhand",
+  "place": {
+    "description": "An eastern plateau state with forested hills, mineral belts and industrial towns.",
+    "known_for": "Adivasi festivals such as Sarhul and Sohrai, traditional arts, waterfalls and forest landscapes.",
+    "contribution": "Coal, iron ore, steel and engineering production supply national industries.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "general overview; further source review needed",
+    "updated": "2026-12-10",
+    "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Adivasi festivals such as Sarhul and Sohrai, traditional arts, waterfalls and forest landscapes.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Agriculture, forest-based livelihoods, mining, steel plants and services coexist. Community traditions and access to resources differ across districts.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Coal, iron ore, steel and engineering production supply national industries.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.ibef.org/states"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://www.ibef.org/states"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "state-38",
+  "name": "Dadra and Nagar Haveli and Daman and Diu",
+  "place": {
+    "description": "A union territory joining inland forested areas and coastal enclaves in western India.",
+    "known_for": "Warli and other local artistic traditions, Tarpa dance, Portuguese-era architecture, coastal festivals and regional cuisines.",
+    "contribution": "Industrial manufacturing, textiles, tourism and coastal commerce connect the territory to western India's economy.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "general overview; further source review needed",
+    "updated": "2026-12-10",
+    "url": "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Warli and other local artistic traditions, Tarpa dance, Portuguese-era architecture, coastal festivals and regional cuisines.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Manufacturing, farming, fishing, tourism and services vary by enclave. Inland settlements and coastal towns have distinct local economies.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Industrial manufacturing, textiles, tourism and coastal commerce connect the territory to western India's economy.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.ibef.org/states"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://www.ibef.org/states"
+    }
+  ]
+}

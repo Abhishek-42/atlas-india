@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "state-13",
+  "name": "Nagaland",
+  "place": {
+    "description": "A northeastern hill state with varied landscapes and distinct Naga communities.",
+    "known_for": "Hornbill Festival, village traditions, weaving, woodcraft and local cuisines.",
+    "contribution": "Agriculture, handicrafts, cultural tourism and regional trade contribute to the northeastern economy.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "general overview; further source review needed",
+    "updated": "2026-12-10",
+    "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Hornbill Festival, village traditions, weaving, woodcraft and local cuisines.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Agriculture, horticulture, crafts, trade and services form part of daily livelihoods. Community and festival practices vary by district and group.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Agriculture, handicrafts, cultural tourism and regional trade contribute to the northeastern economy.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.ibef.org/states"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://www.ibef.org/states"
+    }
+  ]
+}

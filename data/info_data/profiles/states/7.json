@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "state-7",
+  "name": "Delhi",
+  "place": {
+    "description": "India's national capital territory combines historic settlements, national institutions and a densely connected metropolitan economy.",
+    "known_for": "Old Delhi markets, Mughal monuments, diverse food traditions, museums and festivals from many communities.",
+    "contribution": "National administration, trade, education, healthcare and professional services make Delhi a major institutional and economic centre.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "general overview; further source review needed",
+    "updated": "2026-12-10",
+    "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Old Delhi markets, Mughal monuments, diverse food traditions, museums and festivals from many communities.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Daily life involves neighbourhood markets, commuting, education, government offices and service work. Residents come from across India, and housing and transport conditions vary widely.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "National administration, trade, education, healthcare and professional services make Delhi a major institutional and economic centre.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.ibef.org/states/delhi-presentation"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://www.ibef.org/states/delhi-presentation"
+    }
+  ]
+}

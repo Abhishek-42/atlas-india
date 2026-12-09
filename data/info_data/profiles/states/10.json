@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "state-10",
+  "name": "Bihar",
+  "place": {
+    "description": "An eastern Gangetic plains state with ancient centres of learning and extensive agricultural landscapes.",
+    "known_for": "Madhubani painting, Chhath, Buddhist and Jain heritage, Bhojpuri and Maithili cultural traditions.",
+    "contribution": "Agricultural production, historical heritage and a large workforce are important to national economic and cultural life.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "general overview; further source review needed",
+    "updated": "2026-12-10",
+    "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Madhubani painting, Chhath, Buddhist and Jain heritage, Bhojpuri and Maithili cultural traditions.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Farming, trade, small enterprises, education and migration are significant to household livelihoods. Floods and seasonal river conditions affect some districts.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Agricultural production, historical heritage and a large workforce are important to national economic and cultural life.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.ibef.org/states"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://www.ibef.org/states"
+    }
+  ]
+}

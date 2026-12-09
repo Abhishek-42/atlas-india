@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "state-28",
+  "name": "Andhra Pradesh",
+  "place": {
+    "description": "A southeastern coastal state with fertile river deltas, the Eastern Ghats and inland Rayalaseema.",
+    "known_for": "Telugu literature, Kuchipudi, Tirupati, handloom traditions and regional rice and spice dishes.",
+    "contribution": "Food production, seafood, pharmaceuticals, ports and industrial manufacturing are significant.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "general overview; further source review needed",
+    "updated": "2026-12-10",
+    "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Telugu literature, Kuchipudi, Tirupati, handloom traditions and regional rice and spice dishes.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Rice cultivation, aquaculture, horticulture, port work, manufacturing and services support varied livelihoods. Coastal and dry interior districts face different farming conditions.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Food production, seafood, pharmaceuticals, ports and industrial manufacturing are significant.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.ibef.org/states/andhra-pradesh"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://www.ibef.org/states/andhra-pradesh"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "state-12",
+  "name": "Arunachal Pradesh",
+  "place": {
+    "description": "An eastern Himalayan state with river valleys, forests and numerous distinct communities.",
+    "known_for": "Tawang monastery, Ziro valley, bamboo crafts and festivals such as Dree, Losar and Solung.",
+    "contribution": "Its forests, river systems, horticulture and cultural diversity are significant to India's northeastern region.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "general overview; further source review needed",
+    "updated": "2026-12-10",
+    "url": "https://www.incredibleindia.gov.in/en/arunachal-pradesh"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Tawang monastery, Ziro valley, bamboo crafts and festivals such as Dree, Losar and Solung.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/arunachal-pradesh"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Farming, horticulture, weaving, public services and tourism support communities; remote terrain and seasonal rain affect access.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/arunachal-pradesh"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Its forests, river systems, horticulture and cultural diversity are significant to India's northeastern region.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.ibef.org/states"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.incredibleindia.gov.in/en/arunachal-pradesh"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://www.ibef.org/states"
+    }
+  ]
+}

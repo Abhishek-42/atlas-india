@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "city-144108723693888",
+  "name": "Lonavla",
+  "place": {
+    "description": "A hill town in the Western Ghats corridor between Mumbai and Pune.",
+    "known_for": "Hill landscapes, monsoon tourism, nearby forts and chikki sweets.",
+    "contribution": "Tourism and regional transport-linked services are important.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://maharashtratourism.gov.in/districts/pune/"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Hill landscapes, monsoon tourism, nearby forts and chikki sweets.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://maharashtratourism.gov.in/districts/pune/"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Hospitality, retail and transport services support local employment, with seasonal visitor demand.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://maharashtratourism.gov.in/districts/pune/"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Tourism and regional transport-linked services are important.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://pune.gov.in/en/about-district-2/"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://maharashtratourism.gov.in/districts/pune/"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://pune.gov.in/en/about-district-2/"
+    }
+  ]
+}

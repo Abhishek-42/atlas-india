@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "city-79530443066106",
+  "name": "Junnar",
+  "place": {
+    "description": "A historic town in northern Pune district, near the Sahyadri foothills.",
+    "known_for": "Shivneri Fort, historical cave sites and regional Maharashtrian heritage.",
+    "contribution": "Heritage tourism and regional market services are notable activities.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://maharashtratourism.gov.in/districts/pune/"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Shivneri Fort, historical cave sites and regional Maharashtrian heritage.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://maharashtratourism.gov.in/districts/pune/"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Local trade, services and the surrounding agricultural economy influence town life.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://maharashtratourism.gov.in/districts/pune/"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Heritage tourism and regional market services are notable activities.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://pune.gov.in/en/about-district-2/"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://maharashtratourism.gov.in/districts/pune/"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://pune.gov.in/en/about-district-2/"
+    }
+  ]
+}

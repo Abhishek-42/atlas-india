@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "district-29-525",
+  "name": "Bengaluru Urban",
+  "place": {
+    "description": "A metropolitan district of southeastern Karnataka centred on Bengaluru and its surrounding urban settlements.",
+    "known_for": "Kannada cultural institutions, parks, neighbourhood markets and a diverse food scene.",
+    "contribution": "Technology, biotechnology, aerospace and engineering are important contributions.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://www.incredibleindia.gov.in/en/people-and-culture"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Kannada cultural institutions, parks, neighbourhood markets and a diverse food scene.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/people-and-culture"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Software and other professional services, manufacturing, retail and commuting shape much of urban life.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/people-and-culture"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Technology, biotechnology, aerospace and engineering are important contributions.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://investkarnataka.co.in/our-districts/bengaluru-urban/"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.incredibleindia.gov.in/en/people-and-culture"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://investkarnataka.co.in/our-districts/bengaluru-urban/"
+    }
+  ]
+}

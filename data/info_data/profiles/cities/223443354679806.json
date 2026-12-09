@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "city-223443354679806",
+  "name": "Pimpri-Chinchwad",
+  "place": {
+    "description": "An industrial municipality in the Pune urban region with residential neighbourhoods and manufacturing estates.",
+    "known_for": "Maharashtrian festivals, local markets and the urban heritage of the Pune region.",
+    "contribution": "Automotive and engineering manufacturing are prominent.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://maharashtratourism.gov.in/districts/pune/"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Maharashtrian festivals, local markets and the urban heritage of the Pune region.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://maharashtratourism.gov.in/districts/pune/"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Factory employment, services, commuting and small businesses shape its urban economy.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://maharashtratourism.gov.in/districts/pune/"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Automotive and engineering manufacturing are prominent.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://gsda.maharashtra.gov.in/en-pune-district/"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://maharashtratourism.gov.in/districts/pune/"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://gsda.maharashtra.gov.in/en-pune-district/"
+    }
+  ]
+}

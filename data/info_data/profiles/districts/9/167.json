@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "district-9-167",
+  "name": "Mathura",
+  "place": {
+    "description": "A district of the Braj region along the Yamuna, associated with Krishna traditions.",
+    "known_for": "Mathura-Vrindavan temples, Braj Holi and pilgrimage circuits.",
+    "contribution": "Religious tourism and agricultural production connect the district to the wider region.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Mathura-Vrindavan temples, Braj Holi and pilgrimage circuits.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Farming, dairy, local trade and pilgrimage-related services are significant to everyday life.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Religious tourism and agricultural production connect the district to the wider region.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://niveshmitra.up.nic.in/Tourism.aspx"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://niveshmitra.up.nic.in/Tourism.aspx"
+    }
+  ]
+}

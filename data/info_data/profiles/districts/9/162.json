@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "district-9-162",
+  "name": "Lucknow",
+  "place": {
+    "description": "The district includes Uttar Pradesh's capital, a centre of administration and Awadhi heritage.",
+    "known_for": "Chikankari embroidery, Awadhi cuisine, Imambaras and Urdu literary traditions.",
+    "contribution": "Government administration, craft production and regional services are important.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Chikankari embroidery, Awadhi cuisine, Imambaras and Urdu literary traditions.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Public services, education, healthcare, commerce, crafts and agriculture outside the urban core shape livelihoods.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Government administration, craft production and regional services are important.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://nri.up.gov.in/article/en/state-profile"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://nri.up.gov.in/article/en/state-profile"
+    }
+  ]
+}

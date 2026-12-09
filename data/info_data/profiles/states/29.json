@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "state-29",
+  "name": "Karnataka",
+  "place": {
+    "description": "A southern state encompassing the Deccan plateau, Western Ghats, coastal districts and major technology centres.",
+    "known_for": "Kannada literature, Mysuru Dasara, Yakshagana, Hampi, silk, coffee and regional cuisines.",
+    "contribution": "Software, biotechnology, aerospace, engineering, coffee and silk contribute to India's economy.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "general overview; further source review needed",
+    "updated": "2026-12-10",
+    "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Kannada literature, Mysuru Dasara, Yakshagana, Hampi, silk, coffee and regional cuisines.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Technology and service employment, farming, manufacturing, fishing and trade coexist. Bengaluru's metropolitan life differs from that of coastal and interior districts.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Software, biotechnology, aerospace, engineering, coffee and silk contribute to India's economy.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.ibef.org/states/karnataka"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://www.ibef.org/states/karnataka"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "district-9-187",
+  "name": "Varanasi",
+  "place": {
+    "description": "A Ganga-side district whose historic urban centre is an important pilgrimage and learning destination.",
+    "known_for": "River ghats, Banarasi silk, classical music, temples and nearby Sarnath.",
+    "contribution": "Religious and heritage tourism, textiles and education have national cultural importance.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "River ghats, Banarasi silk, classical music, temples and nearby Sarnath.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Weaving, trade, pilgrimage services, education and farming support local livelihoods.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Religious and heritage tourism, textiles and education have national cultural importance.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://nri.up.gov.in/article/en/state-profile"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://nri.up.gov.in/article/en/state-profile"
+    }
+  ]
+}

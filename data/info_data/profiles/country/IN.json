@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "IN",
+  "name": "India",
+  "place": {
+    "description": "A South Asian country spanning the Himalayas, the Indo-Gangetic plains, the Deccan plateau, deserts, forests, coastlines and islands. Its regions have distinct languages, histories and economic networks.",
+    "known_for": "Classical and folk arts, religious and secular festivals, regional cuisines, historic monuments and craft traditions.",
+    "contribution": "Agriculture, manufacturing, technology services, trade, research and cultural heritage contribute to the country's domestic and international connections.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://www.incredibleindia.gov.in/en/people-and-culture"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Classical and folk arts, religious and secular festivals, regional cuisines, historic monuments and craft traditions.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/people-and-culture"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Daily life ranges from agricultural villages and fishing settlements to industrial towns and major metropolitan areas. Local languages, seasons, migration and access to services shape daily routines.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/people-and-culture"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Agriculture, manufacturing, technology services, trade, research and cultural heritage contribute to the country's domestic and international connections.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.ibef.org/economy/indiasnapshot/about-india-at-a-glance"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.incredibleindia.gov.in/en/people-and-culture"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://www.ibef.org/economy/indiasnapshot/about-india-at-a-glance"
+    }
+  ]
+}

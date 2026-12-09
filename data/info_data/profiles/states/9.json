@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "state-9",
+  "name": "Uttar Pradesh",
+  "place": {
+    "description": "A populous northern state centred on the Ganga-Yamuna plains, with important pilgrimage, manufacturing and administrative centres.",
+    "known_for": "Varanasi's ghats, Awadhi cuisine, Taj Mahal, Braj traditions, chikankari and Banarasi silk.",
+    "contribution": "Food production, sugar, crafts, leather goods, electronics and religious tourism connect the state to national markets.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Varanasi's ghats, Awadhi cuisine, Taj Mahal, Braj traditions, chikankari and Banarasi silk.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Agriculture, small workshops, markets, education and services support everyday life. Wheat, rice and sugarcane farming coexist with industrial towns and large cities.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Food production, sugar, crafts, leather goods, electronics and religious tourism connect the state to national markets.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.ibef.org/states/uttar-pradesh"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://www.ibef.org/states/uttar-pradesh"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "district-27-490",
+  "name": "Pune",
+  "place": {
+    "description": "A western Maharashtra district extending from the Sahyadri foothills to the Deccan plains.",
+    "known_for": "Maratha forts, Peshwa heritage, regional snacks, pilgrimage traditions and universities.",
+    "contribution": "Manufacturing, higher education, technology and services connect the district to national supply chains.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://maharashtratourism.gov.in/districts/pune/"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Maratha forts, Peshwa heritage, regional snacks, pilgrimage traditions and universities.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://maharashtratourism.gov.in/districts/pune/"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Urban education and industry coexist with farming, market towns and tourism in the surrounding countryside.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://maharashtratourism.gov.in/districts/pune/"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Manufacturing, higher education, technology and services connect the district to national supply chains.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://pune.gov.in/en/about-district-2/"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://maharashtratourism.gov.in/districts/pune/"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://pune.gov.in/en/about-district-2/"
+    }
+  ]
+}

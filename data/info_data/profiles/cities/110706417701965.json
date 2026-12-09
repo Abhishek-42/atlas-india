@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "city-110706417701965",
+  "name": "Thrippunithura",
+  "place": {
+    "description": "A municipality in Ernakulam district closely connected to the Kochi urban region.",
+    "known_for": "Hill Palace, the former Kochi royal heritage and local arts and festival traditions.",
+    "contribution": "Heritage tourism and regional commercial services are notable.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://www.keralatourism.org/districts/ernakulam/"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Hill Palace, the former Kochi royal heritage and local arts and festival traditions.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.keralatourism.org/districts/ernakulam/"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Residential neighbourhoods, commerce, services and travel within the Kochi region shape everyday life.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.keralatourism.org/districts/ernakulam/"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Heritage tourism and regional commercial services are notable.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.keralatourism.org/districts/ernakulam/"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.keralatourism.org/districts/ernakulam/"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://www.keralatourism.org/districts/ernakulam/"
+    }
+  ]
+}

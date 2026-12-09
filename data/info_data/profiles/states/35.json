@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "state-35",
+  "name": "Andaman and Nicobar Islands",
+  "place": {
+    "description": "An island union territory in the Bay of Bengal and adjoining seas, with tropical forests and extensive marine habitats.",
+    "known_for": "Cellular Jail, maritime history, diverse settler cultures and distinct Indigenous communities whose access and privacy require protection.",
+    "contribution": "Marine biodiversity, conservation, maritime connectivity and tourism are nationally significant.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "general overview; further source review needed",
+    "updated": "2026-12-10",
+    "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Cellular Jail, maritime history, diverse settler cultures and distinct Indigenous communities whose access and privacy require protection.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Fishing, public services, tourism and small-scale trade support accessible settlements; shipping and weather affect supplies. Indigenous communities have distinct circumstances and must not be generalized.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Marine biodiversity, conservation, maritime connectivity and tourism are nationally significant.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.ibef.org/states"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://www.ibef.org/states"
+    }
+  ]
+}

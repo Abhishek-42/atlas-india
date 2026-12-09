@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "city-30589508997014",
+  "name": "Surat",
+  "place": {
+    "description": "An industrial and trading city in southern Gujarat on the Tapi River.",
+    "known_for": "Diamond workshops, textile markets, kite flying and Gujarati snack traditions.",
+    "contribution": "Diamond processing and textiles connect Surat to domestic and overseas markets.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://surat.nic.in/about-surat/"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Diamond workshops, textile markets, kite flying and Gujarati snack traditions.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://surat.nic.in/about-surat/"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Industrial work, commerce, migration and neighbourhood markets shape a diverse urban population.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://surat.nic.in/about-surat/"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Diamond processing and textiles connect Surat to domestic and overseas markets.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://surat.nic.in/culture-heritage/"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://surat.nic.in/about-surat/"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://surat.nic.in/culture-heritage/"
+    }
+  ]
+}

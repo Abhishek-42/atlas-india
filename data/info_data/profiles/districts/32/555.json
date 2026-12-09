@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "district-32-555",
+  "name": "Ernakulam",
+  "place": {
+    "description": "A central Kerala district containing Kochi's commercial region, backwaters and inland settlements.",
+    "known_for": "Maritime heritage, Fort Kochi, Hill Palace and contemporary arts including the Kochi-Muziris Biennale.",
+    "contribution": "Trade, services, tourism and port connectivity are important to Kerala's economy.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://www.keralatourism.org/districts/ernakulam/"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Maritime heritage, Fort Kochi, Hill Palace and contemporary arts including the Kochi-Muziris Biennale.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.keralatourism.org/districts/ernakulam/"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Port and commercial work, fishing, tourism, technology and services coexist with agriculture.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.keralatourism.org/districts/ernakulam/"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Trade, services, tourism and port connectivity are important to Kerala's economy.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.keralatourism.org/districts/ernakulam/"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.keralatourism.org/districts/ernakulam/"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://www.keralatourism.org/districts/ernakulam/"
+    }
+  ]
+}

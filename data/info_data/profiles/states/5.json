@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "state-5",
+  "name": "Uttarakhand",
+  "place": {
+    "description": "A Himalayan state with mountain districts and agricultural plains around the Terai.",
+    "known_for": "Garhwali and Kumaoni traditions, pilgrimage routes, local fairs, forest landscapes and yoga centres.",
+    "contribution": "Pilgrimage, tourism, hydropower, pharmaceuticals and manufacturing are significant activities.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "general overview; further source review needed",
+    "updated": "2026-12-10",
+    "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Garhwali and Kumaoni traditions, pilgrimage routes, local fairs, forest landscapes and yoga centres.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Terrace farming, horticulture, tourism, migration and services shape mountain livelihoods; the plains have larger industrial and agricultural centres.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Pilgrimage, tourism, hydropower, pharmaceuticals and manufacturing are significant activities.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "general overview; further source review needed",
+      "updated": "2026-12-10",
+      "url": "https://www.ibef.org/industry/uttarakhand-presentation"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states.html"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://www.ibef.org/industry/uttarakhand-presentation"
+    }
+  ]
+}

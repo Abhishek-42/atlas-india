@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "district-24-438",
+  "name": "Ahmedabad",
+  "place": {
+    "description": "A central Gujarat district combining a historic commercial city with surrounding industrial and agricultural settlements.",
+    "known_for": "Historic neighbourhoods, textile heritage, architecture, craft traditions and Gujarati food.",
+    "contribution": "Textiles, manufacturing and business services are prominent economic activities.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://gujarattourism.com/handicrafts.html?cid=19"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Historic neighbourhoods, textile heritage, architecture, craft traditions and Gujarati food.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://gujarattourism.com/handicrafts.html?cid=19"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Manufacturing, commerce, services and farming form different parts of district life.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://gujarattourism.com/handicrafts.html?cid=19"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Textiles, manufacturing and business services are prominent economic activities.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.ibef.org/states/gujarat"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://gujarattourism.com/handicrafts.html?cid=19"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://www.ibef.org/states/gujarat"
+    }
+  ]
+}

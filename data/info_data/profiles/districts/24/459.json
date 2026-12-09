@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "district-24-459",
+  "name": "Surat",
+  "place": {
+    "description": "A southern Gujarat district with an industrial and commercial hub near the Tapi River and coastal settlements.",
+    "known_for": "Textiles, diamond processing, Makar Sankranti, Navratri and local craft traditions.",
+    "contribution": "Diamond cutting and polishing and textile production are internationally connected industries.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://surat.nic.in/culture-heritage/"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Textiles, diamond processing, Makar Sankranti, Navratri and local craft traditions.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://surat.nic.in/culture-heritage/"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Factory work, trading, services and agriculture support households across urban and rural areas.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://surat.nic.in/culture-heritage/"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Diamond cutting and polishing and textile production are internationally connected industries.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://surat.nic.in/district-at-a-glance/"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://surat.nic.in/culture-heritage/"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://surat.nic.in/district-at-a-glance/"
+    }
+  ]
+}

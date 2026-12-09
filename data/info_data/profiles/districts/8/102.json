@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "region_id": "district-8-102",
+  "name": "Jaipur",
+  "place": {
+    "description": "An Atlas-mapped Rajasthan district centred on the state capital; the polygon may reflect an earlier administrative configuration.",
+    "known_for": "Pink City architecture, jewellery, block printing, palaces and craft markets.",
+    "contribution": "Heritage tourism, gem processing, trade and administration are important economic activities.",
+    "source": "Atlas India editorial summary",
+    "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+    "review_status": "source-linked editorial",
+    "updated": "2026-12-10",
+    "url": "https://www.tourism.rajasthan.gov.in/jaipur.html"
+  },
+  "details": [
+    {
+      "title": "Culture & heritage",
+      "text": "Pink City architecture, jewellery, block printing, palaces and craft markets.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.tourism.rajasthan.gov.in/jaipur.html"
+    },
+    {
+      "title": "Everyday life & livelihoods",
+      "text": "Government services, commerce, tourism, crafts and agriculture support different settlements.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://www.tourism.rajasthan.gov.in/jaipur.html"
+    },
+    {
+      "title": "Economy & national significance",
+      "text": "Heritage tourism, gem processing, trade and administration are important economic activities.",
+      "source": "Atlas India editorial summary",
+      "method": "Original qualitative synthesis; examples, not exhaustive; individual facts subject to review",
+      "review_status": "source-linked editorial",
+      "updated": "2026-12-10",
+      "url": "https://lsg.urban.rajasthan.gov.in/content/raj/udh/en/UDH/development-authority/jaipur-development-authority/jaipur-the-pink-city/AboutJaipur.html"
+    }
+  ],
+  "references": [
+    {
+      "title": "Culture and tourism reference",
+      "url": "https://www.tourism.rajasthan.gov.in/jaipur.html"
+    },
+    {
+      "title": "Economic and regional reference",
+      "url": "https://lsg.urban.rajasthan.gov.in/content/raj/udh/en/UDH/development-authority/jaipur-development-authority/jaipur-the-pink-city/AboutJaipur.html"
+    }
+  ]
+}
