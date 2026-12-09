@@ -37,6 +37,7 @@
   <script defer src="assets/js/ui/bind-controls.js"></script>
   <script defer src="assets/js/data/boundary-lod.js"></script>
   <script defer src="assets/js/data/urban.js"></script>
+  <script defer src="assets/js/ui/regional-info.js"></script>
   <script defer src="assets/js/main.js"></script>
 </head>
 <body>
@@ -67,6 +68,11 @@
     </header>
     <main class="composition">
       <section class="intro" aria-labelledby="region-title">
+        <div id="info-tabs" class="info-tabs" role="tablist" aria-label="Regional information">
+          <button type="button" role="tab" id="tab-place" data-tab="place" aria-controls="info-place" aria-selected="true">Place</button>
+          <button type="button" role="tab" id="tab-details" data-tab="details" aria-controls="info-details" aria-selected="false" tabindex="-1">Details</button>
+          <button type="button" role="tab" id="tab-stats" data-tab="stats" aria-controls="info-stats" aria-selected="false" tabindex="-1">Stats</button>
+        </div>
         <div class="edition"><span class="hairline"></span> ATLAS / 01</div>
         <button id="browse" class="directory-link" type="button">States &amp; territories <span aria-hidden="true">↗</span></button>
         <div class="intro-content">
@@ -74,12 +80,17 @@
           <h1 id="region-title">India<span>.</span></h1>
           <p id="description">A geographical portrait of a nation. Explore its states, districts and the places that connect them.</p>
         </div>
+        <section id="info-place" class="info-panel" role="tabpanel" aria-labelledby="tab-place">
+        <div id="info-place-summary" class="info-place-summary"></div>
         <div class="statistics" aria-labelledby="stats-title">
           <div class="eyebrow">IN FOCUS</div>
           <h2 id="stats-title">The nation in numbers.</h2>
           <div id="stats" aria-live="polite"></div>
-          <p id="stats-note" class="stats-note">Historical baseline · Census of India, 2011</p>
+          <p id="stats-note" class="stats-note"></p>
         </div>
+        </section>
+        <section id="info-details" class="info-panel" role="tabpanel" aria-labelledby="tab-details" hidden></section>
+        <section id="info-stats" class="info-panel" role="tabpanel" aria-labelledby="tab-stats" hidden></section>
         <div class="reference">20° 35′ N &nbsp; 78° 58′ E<br><span>Indian subcontinent</span></div>
       </section>
       <div id="sidebar-resizer" class="sidebar-resizer" role="separator" aria-label="Resize information sidebar" aria-orientation="vertical" aria-valuemin="220" aria-valuemax="460" aria-valuenow="310" tabindex="0"></div>
@@ -110,7 +121,7 @@
         <div class="map-hint">Drag to explore · Scroll to zoom · Right-drag to rotate</div>
       </section>
     </main>
-    <footer class="footer"><span>INDIA / A DIGITAL GEOGRAPHICAL ATLAS</span><div class="footer-links"><button id="sources" type="button">Sources</button><span>EXPLORER <span class="gold">·</span> V1.0</span></div></footer>
+    <footer class="footer"><span>INDIA / A DIGITAL GEOGRAPHICAL ATLAS</span><div class="footer-links"><button id="sources" type="button">Sources</button><span>EXPLORER <span class="gold">·</span> V1.3 PREVIEW</span></div></footer>
   </div>
   <dialog id="drawer" class="drawer" aria-labelledby="drawer-title"><div class="drawer-top"><div><div class="eyebrow">THE ATLAS</div><h2 id="drawer-title">Explore regions</h2></div><button id="close" class="close" type="button" aria-label="Close panel">×</button></div><div id="drawer-content"></div></dialog>
   <noscript>Enable JavaScript to explore the interactive map.</noscript>

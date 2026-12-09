@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "region_id": "state-32",
+  "population": {
+    "total": 36207000,
+    "male": 17395000,
+    "female": 18812000,
+    "year": 2026,
+    "reference_date": "2026-03-01",
+    "source": "MoHFW population projections \u00b7 NHP 2023, table 1.1.2(d)",
+    "url": "https://cbhidghs.mohfw.gov.in/sites/default/files/2024-09/Final-Central-Bureau-of-Health-Intelligene-July-2024.pdf#page=38",
+    "method": "Government projection, rounded to thousands",
+    "precision_people": 1000
+  },
+  "metrics": [
+    {
+      "id": "literacy_rate",
+      "label": "Literacy \u00b7 age 7+",
+      "value": 95.6,
+      "unit": "%",
+      "year": 2025,
+      "source": "MoSPI PLFS 2025, Table 7",
+      "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1780040415321_0624fb13-fb47-40bc-b470-7c7e9635c3ef_PLFS_2025_F_REV_29052026.pdf#page=87",
+      "method": "Survey estimate, rural + urban, persons aged 7 and above"
+    }
+  ]
+}

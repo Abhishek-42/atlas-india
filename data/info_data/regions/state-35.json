@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "region_id": "state-35",
+  "population": {
+    "total": 406000,
+    "male": 214000,
+    "female": 192000,
+    "year": 2026,
+    "reference_date": "2026-03-01",
+    "source": "MoHFW population projections \u00b7 NHP 2023, table 1.1.2(d)",
+    "url": "https://cbhidghs.mohfw.gov.in/sites/default/files/2024-09/Final-Central-Bureau-of-Health-Intelligene-July-2024.pdf#page=38",
+    "method": "Government projection, rounded to thousands",
+    "precision_people": 1000
+  }
+}

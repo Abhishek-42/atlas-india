@@ -1,0 +1,42 @@
+/* V1.3 — uses the existing atlas palette, no map layout changes. */
+.intro { min-width:0; }
+.info-tabs { display:flex; overflow-x:auto; overflow-y:hidden; flex:none; gap:0; max-width:100%; border-bottom:1px solid var(--line); scrollbar-width:thin; overscroll-behavior-x:contain; touch-action:pan-x; margin:0 0 16px; }
+.info-tabs button { flex:1 0 88px; min-width:88px; white-space:nowrap; padding:12px 9px; border-bottom:2px solid transparent; color:var(--muted); font-size:12px; }
+.info-tabs button[aria-selected=true] { color:var(--gold); border-color:var(--gold); background:color-mix(in srgb,var(--gold) 7%,transparent); }
+.info-tabs button:focus-visible { outline-offset:-3px; }
+.info-tabs.dragging { cursor:grabbing; user-select:none; }
+.info-tabs.dragging button { cursor:grabbing; }
+.info-panel { min-width:0; overflow-wrap:anywhere; }
+.info-panel h2 { font:400 25px/1.12 var(--serif); margin:8px 0 12px; }
+.info-panel h3 { font:400 21px/1.15 var(--serif); margin:18px 0 8px; }
+.info-panel details { border-top:1px solid var(--line); padding:12px 0; }
+.info-panel summary { cursor:pointer; font-size:13px; color:var(--gold); }
+.info-panel details p { margin:9px 0 0; }
+.info-panel .info-metric { border-top:1px solid var(--line); padding:12px 0; display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 12px; align-items:baseline; }
+.info-panel .info-metric strong { font-weight:500; font-variant-numeric:tabular-nums; }
+.info-panel .info-metric small,.info-source,.info-secondary { font-size:10px; color:var(--muted); line-height:1.5; }
+.info-panel .info-metric small { flex-basis:100%; }
+.info-panel .info-big { font:400 clamp(28px,3vw,42px)/1.05 var(--serif); color:var(--ink); margin:8px 0 4px; font-variant-numeric:tabular-nums; overflow-wrap:anywhere; }
+.info-panel .info-source { display:block; margin:5px 0 12px; }
+.info-panel .info-chart { margin:12px 0 20px; min-width:0; }
+.info-panel .info-chart button { border:1px solid var(--line); padding:5px 8px; color:var(--muted); font-size:11px; margin:3px 4px 3px 0; }
+.info-panel .info-chart button[aria-pressed=true] { color:var(--gold); border-color:var(--gold); }
+.info-panel .info-bar { display:flex; height:12px; border-radius:2px; overflow:hidden; background:var(--line); margin:9px 0; }
+.info-panel .info-bar span:first-child,.info-panel .info-pyramid .male { background:var(--gold); }
+.info-panel .info-bar span:last-child,.info-panel .info-pyramid .female { background:#71899b; }
+.info-panel .info-pyramid { display:grid; grid-template-columns:minmax(0,1fr) 43px minmax(0,1fr); gap:3px; align-items:center; font-size:9px; color:var(--muted); }
+.info-panel .info-pyramid .male { justify-self:end; }
+.info-panel .info-pyramid .female { justify-self:start; }
+.info-panel .info-pyramid button { height:12px; min-width:0; padding:0; margin:0; border:0; }
+.info-panel .info-pyramid button:focus-visible { outline-offset:1px; }
+.info-panel .info-pyramid label { text-align:center; }
+.info-panel .info-chart-readout { min-height:30px; font-size:11px; color:var(--muted); }
+.info-panel .info-trend { width:100%; height:auto; overflow:visible; display:block; }
+.info-panel .info-trend circle { fill:var(--gold); cursor:pointer; }
+.info-panel .info-trend text { fill:var(--muted); font-size:9px; }
+.info-panel .info-trend polyline { fill:none; stroke:var(--gold); stroke-width:2; }
+.info-panel .info-empty { border-top:1px solid var(--line); padding-top:12px; }
+.info-place-summary { margin:0 0 14px; }
+.info-place-summary a { color:var(--gold); font-size:10px; }
+.intro .info-panel .statistics { padding-inline:0; }
+@media(max-width:760px){ .info-tabs{margin:0;} .intro .info-panel #stats{grid-template-columns:repeat(auto-fit,minmax(100px,1fr));} }

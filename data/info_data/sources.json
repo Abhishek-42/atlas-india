@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "population": {
+    "source": "Ministry of Health and Family Welfare, NHP 2023 table 1.1.2(d)",
+    "reference_date": "2026-03-01",
+    "url": "https://cbhidghs.mohfw.gov.in/sites/default/files/2024-09/Final-Central-Bureau-of-Health-Intelligene-July-2024.pdf#page=38",
+    "note": "Projected estimates in thousands; published sex totals may differ by rounding. Combined UT 38 sums the two published former UT rows."
+  },
+  "worldpop": {
+    "source": "WorldPop Global2 R2025A v1, University of Southampton",
+    "url": "https://api.worldpop.org/v3/documentation",
+    "population_doi": "10.5258/SOTON/WP00839",
+    "agesex_doi": "10.5258/SOTON/WP00841",
+    "licence": "CC BY 4.0",
+    "note": "Spatial estimates, not census; source boundary errors affect estimates. No totals for disputed/claimed-area records."
+  },
+  "wiki": {
+    "source": "Wikipedia contributors",
+    "url": "https://en.wikipedia.org/",
+    "licence": "CC BY-SA 4.0",
+    "note": "Use explicit region-to-article mappings; preserve article link and attribution. Do not confuse metropolitan populations and municipal polygons."
+  },
+  "literacy": {
+    "source": "MoSPI PLFS 2025, Table 7",
+    "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1780040415321_0624fb13-fb47-40bc-b470-7c7e9635c3ef_PLFS_2025_F_REV_29052026.pdf#page=87",
+    "year": 2025,
+    "note": "Survey estimates for people aged 7+; 28 states and Delhi transcribed from official indexed table. Other UT and national rows not imported; screenshot unavailable."
+  }
+}

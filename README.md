@@ -1,4 +1,6 @@
-# India Geo Atlas — v1.1
+# India Geo Atlas — V1.3 preview
+
+V1.3 adds responsive Place, Details and Stats panels, sourced 2026 national and state/UT population projections, selected 2025 literacy estimates, demographic charts, a versioned regional JSON data store and offline data-update tools. V1.2.1 municipal geometry is unchanged. District and municipal population imports, detailed descriptions, and economy coverage are pending; missing values are not invented. See [V1.3 information system and update guide](docs/V1.3.md).
 
 V1.1 adds bundled nationwide state and district boundaries, with six levels of detail, shared-edge optimized geometry and full-resolution Explore district isolation. This is an interactive geographical atlas frontend, not yet the complete national settlement database.
 
@@ -56,9 +58,9 @@ Hover and click share a single picking routine. Rendered-feature queries are pre
 ## Data and limitations
 
 - Default state and district geometry: Survey of India-derived July 2024 community mirror, 1:1,000,000 source scale. LOD 1–5 use matching shared-edge coverage; LOD 6 preserves isolated district source geometry. See [boundary release notes](docs/BOUNDARY_RELEASE.md) for provenance, limits and publication status. Legacy providers are available with `?boundaryPreview=0`.
-- Default V1.1 has no verified city or town polygons; no point substitutes are displayed. Legacy mode can retrieve OSM settlement coordinates.
+- V1.2.1 adds 3,343 municipal preview polygons visible only in Explore after district selection. Source accuracy, overlaps and redistribution permissions remain subject to review. Legacy mode can retrieve OSM settlement coordinates.
 - National statistics: historical Census 2011 figures. Missing regional demographic records remain unavailable.
-- Place polygons and a comprehensive settlement database have not been imported; city/town isolation is unavailable in the default V1.1 boundary mode.
+- Municipal isolation is available for imported preview polygons; a comprehensive settlement database is not yet available.
 - Decorative 3D height is not terrain elevation or population. External data availability, coverage, accuracy and licensing must be checked before public deployment.
 
 ### Recommended geospatial resource

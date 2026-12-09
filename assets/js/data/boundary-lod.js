@@ -37,7 +37,7 @@ async function atlasLoad(path, signal, full = false) {
     const response = await fetch(atlasRoot + path, {
         signal: signal ? AbortSignal.any([signal,AbortSignal.timeout(16000)]) : AbortSignal.timeout(16000), cache: full ? 'no-store' : 'default'
     });
-    if (!response.ok) throw new Error('Boundary HTTP ' + response.status);
+    if (!response.ok) throw new Error('Boundary HTTP ' + response.status + ' · ' + path);
     return atlasValidate(await response.json());
 }
 function atlasCancel() {
